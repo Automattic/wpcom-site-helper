@@ -68,6 +68,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin bar: Show the Coming Soon badge on sites in the private Coming Soon mode.
 - Admin menu: Fix plugin menu items missing from the WordPress.com sidebar after the WordPress 7.1.5 security release.
 - Admin menu: Keep the open mobile menu above page headers such as WooCommerce's.
+- AI Launchpad: Show a ChatGPT or Claude connection in "Which AI do you use?" on return to the tab, even when it was made without clicking Connect.
 - Block editor: Keep justified paragraphs justified on the published page after older posts are edited.
 - Block editor: Prevent the editor from crashing on browsers without Array.prototype.toSorted(), such as Chrome before 110, Safari before 16 and Firefox before 115.
 - CoBlocks: Fix blocks with a theme or Font Library font showing the browser's default font.
