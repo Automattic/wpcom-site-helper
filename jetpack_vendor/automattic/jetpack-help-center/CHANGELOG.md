@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Use the WordPress 7.2 help icon for the admin bar entry point.
+
 ### Fixed
 - Atomic: Read the WordPress.com blog ID through Jetpack_Options, so that a migrated site gets its own ID.
 
