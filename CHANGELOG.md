@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Protect: Add a Protect page to wp-admin, offering an upgrade for sites whose plan does not include it.
 - Redirect author links that use an author's previous slug, such as after a WordPress.com username change, to their current author page.
 - Themes: Announce when a WordPress.com theme is installed, so it can be tracked.
+- WooCommerce Analytics: Answer storefront tracking requests before plugins load, so each page view costs the site less.
 
 ### Changed
 - Admin Interface Style: Use the Classic style (WP Admin) on sites that never chose a style.
