@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - WooCommerce Analytics: Answer storefront tracking requests before plugins load, so each page view costs the site less.
 
 ### Changed
+- Admin bar: Make the cart and notifications unread dots light blue, to match the WordPress.com dashboard.
 - Admin Interface Style: Use the Classic style (WP Admin) on sites that never chose a style.
 - Admin menu: Sort the Jetpack menu alphabetically, with My Jetpack at the top and Settings at the bottom.
 - Backup: After upgrading, show that backups are being set up until the new plan reaches the site, instead of offering the upgrade again.
