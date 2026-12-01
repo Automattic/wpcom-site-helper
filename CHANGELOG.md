@@ -37,6 +37,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Show a clear message when connecting the site to WordPress.com from the Connectors card fails, instead of WordPress.com's raw error text.
 - Connection: Use one wording on the Connectors screen for the consent notice shown before connecting, for Offline Mode, and for the ownership lock.
 - Help Center: Use the WordPress 7.2 help icon in the admin bar.
+- Holiday Snow: Hide the snow for visitors who ask for reduced motion.
 - Improve performance of site sticker checks.
 - Launch site: Open the updated launch flow from wp-admin, and return to the screen it started from.
 - Load the Real User Monitoring script only after visitors allow statistics, when the WP Consent API is active.
