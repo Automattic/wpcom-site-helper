@@ -91,6 +91,7 @@ This is an alpha version! The changes listed here are not final.
 - Google Analytics: Refuse new Measurement IDs with extra text around them.
 - Hide the WordPress Agent on WordPress.com sites that no longer have a plan granting Big Sky.
 - Imports: Keep the Jetpack Sync HTTPS history of the site URLs when restoring a Playground backup, so WordPress.com keeps the site's https:// address.
+- Imports: Take column defaults from the site's MySQL schema, so Studio sites with defaults from older SQLite drivers no longer fail with "Invalid default value" (ERROR 1067).
 - Improve performance by reusing Atomic_Persistent_Data across all calls within a request.
 - Jetpack Settings: Send the Google Analytics upgrade to the WordPress.com plans that include it.
 - Media: Let the Audio and Podcast Episode blocks upload .m4a files.
