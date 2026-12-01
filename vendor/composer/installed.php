@@ -380,9 +380,9 @@
             'dev_requirement' => false,
         ),
         'automattic/scheduled-updates' => array(
-            'pretty_version' => '0.15.1-alpha.1796071810',
-            'version' => '0.15.1.0-alpha1796071810',
-            'reference' => '62363c51d72514d07cb430d0e1d8d6cb96245690',
+            'pretty_version' => '0.15.1-alpha.1796122389',
+            'version' => '0.15.1.0-alpha1796122389',
+            'reference' => 'ff1309b723e93da7efa7133468569ad902df8dea',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/scheduled-updates',
             'aliases' => array(),

@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Link each scheduled update's "Edit" button in the Plugins list to its edit page in the new WordPress.com dashboard.
+
 ## [0.15.0] - 2026-10-14
 ### Changed
 - Internal: No longer require automattic/jetpack-changelogger as a per-project dev dependency. [#48225]
