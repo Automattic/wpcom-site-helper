@@ -256,7 +256,7 @@
         'automattic/jetpack-mu-wpcom' => array(
             'pretty_version' => '6.12.0-alpha.1796134703',
             'version' => '6.12.0.0-alpha1796134703',
-            'reference' => 'bde53181a87b89375058025f68571e24cf7b671f',
+            'reference' => 'a70d53adcdaf5eff12fe87d1c7f8f09c1444cc5a',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-mu-wpcom',
             'aliases' => array(),
