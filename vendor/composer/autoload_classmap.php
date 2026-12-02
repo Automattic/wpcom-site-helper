@@ -144,6 +144,7 @@ return array(
     'Automattic\\Jetpack\\Heartbeat' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-heartbeat.php',
     'Automattic\\Jetpack\\Help_Center\\Help_Center' => $baseDir . '/jetpack_vendor/automattic/jetpack-help-center/src/class-help-center.php',
     'Automattic\\Jetpack\\Help_Center\\Jetpack_Wpcom_Request_Client' => $baseDir . '/jetpack_vendor/automattic/jetpack-help-center/src/class-jetpack-wpcom-request-client.php',
+    'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_AI_Agent' => $baseDir . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-ai-agent.php',
     'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Article_Rating' => $baseDir . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-article-rating.php',
     'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_Authenticate' => $baseDir . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-authenticate.php',
     'Automattic\\Jetpack\\Help_Center\\WP_REST_Help_Center_CTA' => $baseDir . '/jetpack_vendor/automattic/jetpack-help-center/src/class-wp-rest-help-center-cta.php',

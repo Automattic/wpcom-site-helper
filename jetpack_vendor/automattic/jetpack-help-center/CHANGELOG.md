@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.4.1-alpha] - unreleased
+## [0.5.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Add an endpoint that streams replies from the support bots.
 
 ### Changed
 - Use the WordPress 7.2 help icon for the admin bar entry point.
@@ -53,7 +56,7 @@ This is an alpha version! The changes listed here are not final.
 - Allow consumers to provide the WordPress.com authentication state and request client used by the Help Center.
 - Initial version, extracted from Jetpack MU WPCOM to its own package for external consumption.
 
-[0.4.1-alpha]: https://github.com/Automattic/jetpack-help-center/compare/v0.4.0...v0.4.1-alpha
+[0.5.0-alpha]: https://github.com/Automattic/jetpack-help-center/compare/v0.4.0...v0.5.0-alpha
 [0.4.0]: https://github.com/Automattic/jetpack-help-center/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/Automattic/jetpack-help-center/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/Automattic/jetpack-help-center/compare/v0.3.0...v0.3.1
