@@ -100,6 +100,7 @@ This is an alpha version! The changes listed here are not final.
 - Imports: Keep the Jetpack Sync HTTPS history of the site URLs when restoring a Playground backup, so WordPress.com keeps the site's https:// address.
 - Imports: Shorten composite indexes that are longer than MySQL allows, instead of failing the restore.
 - Imports: Take column defaults from the site's MySQL schema, so Studio sites with defaults from older SQLite drivers no longer fail with "Invalid default value" (ERROR 1067).
+- Imports: Use about half the disk space during a backup restore by moving extracted files and deleting the archive once it is extracted.
 - Imports: Widen text columns to fit multibyte values in latin1 tables, instead of truncating them or failing the restore.
 - Improve performance by reusing Atomic_Persistent_Data across all calls within a request.
 - Jetpack Settings: Send the Google Analytics upgrade to the WordPress.com plans that include it.
