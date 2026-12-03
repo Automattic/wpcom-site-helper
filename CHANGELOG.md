@@ -29,6 +29,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Admin bar: Make the cart and notifications unread dots light blue, to match the WordPress.com dashboard.
 - Admin Interface Style: Use the Classic style (WP Admin) on sites that never chose a style.
+- Admin menu: Hide Jetpack › Monetize when the Monetize module is turned off, as on other Jetpack sites.
 - Admin menu: Sort the Jetpack menu alphabetically, with My Jetpack at the top and Settings at the bottom.
 - Backup: After upgrading, show that backups are being set up until the new plan reaches the site, instead of offering the upgrade again.
 - Backup: Open the Backup page in wp-admin from the Jetpack menu, instead of on WordPress.com.
