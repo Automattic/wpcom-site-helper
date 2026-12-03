@@ -106,6 +106,7 @@ This is an alpha version! The changes listed here are not final.
 - Playground importer: write spatial values as MySQL geometry, and turn the widest VARCHAR columns into TEXT when a row is too large for MySQL.
 - Plugins: Fix the Add Plugins screen timing out when an installed Marketplace plugin is older than its listing.
 - Plugins: Keep plugin details links from themes in wp-admin so their popup loads.
+- Plugins: Show Marketplace prices on Add Plugins in your account's currency instead of US dollars.
 - Premium Analytics: Move between conversion funnel steps with the arrow keys, show each step's tooltip as soon as it takes keyboard focus, have screen readers read that tooltip, and label the tooltip's rate "Conversion rate".
 - Premium Analytics: Name each widget chart after its widget, so screen readers can tell the charts on a dashboard apart.
 - Premium Analytics: Stop long row names in cards such as Top UTM from running under the views count on hover.
