@@ -96,6 +96,7 @@ This is an alpha version! The changes listed here are not final.
 - Imports: Include the underlying reason in ZIP open and extraction error messages.
 - Imports: Keep hex defaults of binary columns, like Wordfence's IP columns, valid in MySQL.
 - Imports: Keep the Jetpack Sync HTTPS history of the site URLs when restoring a Playground backup, so WordPress.com keeps the site's https:// address.
+- Imports: Shorten composite indexes that are longer than MySQL allows, instead of failing the restore.
 - Imports: Take column defaults from the site's MySQL schema, so Studio sites with defaults from older SQLite drivers no longer fail with "Invalid default value" (ERROR 1067).
 - Improve performance by reusing Atomic_Persistent_Data across all calls within a request.
 - Jetpack Settings: Send the Google Analytics upgrade to the WordPress.com plans that include it.
