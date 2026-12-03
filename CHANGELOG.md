@@ -42,6 +42,7 @@ This is an alpha version! The changes listed here are not final.
 - Launch site: Open the updated launch flow from wp-admin, and return to the screen it started from.
 - Load the Real User Monitoring script only after visitors allow statistics, when the WP Consent API is active.
 - Media: Keep the AI marker when converting HEIC uploads to JPEG.
+- Multisite: Hide Tools › Network Setup and explain that multisite is not supported when someone opens the screen.
 - My Jetpack: Hide the WordPress.com Reader row from Features, since WordPress.com keeps the Reader on.
 - My Jetpack: Send the plan purchase link to WordPress.com's plan upgrade flow, hiding it where there is no plan to upgrade to, and the plan manage link to the site's WordPress.com purchases, hiding both on staging and agency-managed sites.
 - My Jetpack: Send the Social and Podcast upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
