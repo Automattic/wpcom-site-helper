@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Backup: Send the Backup upgrade in My Jetpack to the WordPress.com plans that include backups.
 - Connection: Ask for confirmation before disconnecting your user account, and offer to transfer ownership first when you own the connection.
 - Connection: Show a clear message when connecting the site to WordPress.com from the Connectors card fails, instead of WordPress.com's raw error text.
+- Connection: Stop warning about the connection owner on the Delete Users screen, where the owner cannot be deleted.
 - Connection: Use one wording on the Connectors screen for the consent notice shown before connecting, for Offline Mode, and for the ownership lock.
 - Help Center: Use the WordPress 7.2 help icon in the admin bar.
 - Holiday Snow: Hide the snow for visitors who ask for reduced motion.
