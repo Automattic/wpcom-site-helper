@@ -82,6 +82,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin color schemes: Make the sidebar upsell nudge follow the core color scheme, including while picking one on the profile page.
 - Admin menu: Fix plugin menu items missing from the WordPress.com sidebar after the WordPress 7.1.5 security release.
 - Admin menu: Keep the open mobile menu above page headers such as WooCommerce's.
+- AI Assistant banner: Hide the Dashboard banner when MCP is on or an available WordPress Agent is enabled.
 - AI Launchpad: Show a ChatGPT or Claude connection in "Which AI do you use?" on return to the tab, even when it was made without clicking Connect.
 - Block editor: Keep justified paragraphs justified on the published page after older posts are edited.
 - Block editor: Prevent the editor from crashing on browsers without Array.prototype.toSorted(), such as Chrome before 110, Safari before 16 and Firefox before 115.
