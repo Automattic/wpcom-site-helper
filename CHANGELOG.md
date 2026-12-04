@@ -54,6 +54,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Send the Social and Podcast upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
 - My Jetpack: Send the VideoPress and Forms upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
 - On WordPress 7.2 beta builds, also ignore a Gutenberg plugin older than 24.3, the Gutenberg version bundled in WordPress 7.2.
+- Plugins: Show the plugin whose name or slug matches a search exactly first on the Add Plugins screen, ahead of Marketplace plugins.
 - Premium Analytics: Always offer adding and removing widgets on the dashboard.
 - Premium Analytics: Draw visitors inside the views bar in the Traffic summary's bar chart, as Jetpack Stats v1 does.
 - Premium Analytics: Lighten heatmap colors in cards such as Posting activity and Views over years, while keeping low values distinct from empty cells.
@@ -120,6 +121,7 @@ This is an alpha version! The changes listed here are not final.
 - Playground importer: write spatial values as MySQL geometry, and turn the widest VARCHAR columns into TEXT when a row is too large for MySQL.
 - Plugins: Fix the Add Plugins screen timing out when an installed Marketplace plugin is older than its listing.
 - Plugins: Keep plugin details links from themes in wp-admin so their popup loads.
+- Plugins: Show Marketplace matches for Add Plugins searches of more than one word.
 - Plugins: Show Marketplace prices on Add Plugins in your account's currency instead of US dollars.
 - Premium Analytics: Move between conversion funnel steps with the arrow keys, show each step's tooltip as soon as it takes keyboard focus, have screen readers read that tooltip, and label the tooltip's rate "Conversion rate".
 - Premium Analytics: Name each widget chart after its widget, so screen readers can tell the charts on a dashboard apart.
