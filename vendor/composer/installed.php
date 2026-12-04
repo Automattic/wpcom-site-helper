@@ -92,9 +92,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-blocks' => array(
-            'pretty_version' => '4.0.2-alpha.1796071810',
-            'version' => '4.0.2.0-alpha1796071810',
-            'reference' => '4aafd2cbe22a0d465e484e002014d3367916f79c',
+            'pretty_version' => '4.0.2-alpha.1796409550',
+            'version' => '4.0.2.0-alpha1796409550',
+            'reference' => '89860417bd8c2e2526ae4c7963efbe05b5f5b8cb',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-blocks',
             'aliases' => array(),
