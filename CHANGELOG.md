@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Managed themes: Keep the list of symlinked (managed) themes in the `wpcomsh_at_managed_themes` option and sync it, like `wpcomsh_at_managed_plugins`.
 - Media: Keep the AI marker in images after they are edited.
 - My Jetpack (Simple): Add an intro banner that explains Jetpack and links admins to the plans page.
+- Plugins: Add a Discover tab to the Add Plugins screen, laid out like the WordPress.com plugin browser. The Marketplace tab is renamed Premium, and sites whose plan can't install plugins see an upgrade banner on every tab.
 - Protect: Add a Protect page to wp-admin, offering an upgrade for sites whose plan does not include it.
 - Redirect author links that use an author's previous slug, such as after a WordPress.com username change, to their current author page.
 - Themes: Announce when a WordPress.com theme is installed, so it can be tracked.
@@ -54,6 +55,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Send the Social and Podcast upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
 - My Jetpack: Send the VideoPress and Forms upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
 - On WordPress 7.2 beta builds, also ignore a Gutenberg plugin older than 24.3, the Gutenberg version bundled in WordPress 7.2.
+- Plugins: Price Marketplace plugins by the month on Add Plugins, with the yearly price and its saving below, and start their checkout on the monthly term.
 - Plugins: Show the plugin whose name or slug matches a search exactly first on the Add Plugins screen, ahead of Marketplace plugins.
 - Premium Analytics: Always offer adding and removing widgets on the dashboard.
 - Premium Analytics: Draw visitors inside the views bar in the Traffic summary's bar chart, as Jetpack Stats v1 does.
