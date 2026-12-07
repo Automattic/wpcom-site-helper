@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Atomic: Read the WordPress.com blog ID through Jetpack_Options, so that a migrated site gets its own ID.
+- Open state: Save and return the open, minimized, and router history state that apps other than WordPress.com keep under their own keys.
 
 ## [0.4.0] - 2026-10-14
 ### Added

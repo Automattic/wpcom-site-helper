@@ -200,9 +200,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-help-center' => array(
-            'pretty_version' => '0.5.0-alpha.1796203118',
-            'version' => '0.5.0.0-alpha1796203118',
-            'reference' => '91fe6168ce6c9f5e21d3417f5eb1628d17d320f6',
+            'pretty_version' => '0.5.0-alpha.1796647518',
+            'version' => '0.5.0.0-alpha1796647518',
+            'reference' => '239ca662cd21f300b454fa78de2ec350591fa8f2',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-help-center',
             'aliases' => array(),
