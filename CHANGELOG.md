@@ -123,6 +123,7 @@ This is an alpha version! The changes listed here are not final.
 - Playground backup restores: restore databases whose tables use a prefix other than `wp_`, like Studio sites pulled from such a site, instead of failing with "Missing site URL."
 - Playground importer: keep NULL values as NULL so nullable UNIQUE columns with several NULL rows import.
 - Playground importer: write spatial values as MySQL geometry, and turn the widest VARCHAR columns into TEXT when a row is too large for MySQL.
+- Playground imports: Restore the roles of a site that uses another table prefix, so its owner can be added as an administrator.
 - Playground restores: extract ZIP archives while consuming them, so restoring a large site needs about one copy of its size in disk space.
 - Plugins: Fix the Add Plugins screen timing out when an installed Marketplace plugin is older than its listing.
 - Plugins: Keep plugin details links from themes in wp-admin so their popup loads.
