@@ -317,9 +317,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-rtc' => array(
-            'pretty_version' => '0.2.1-alpha.1796238468',
-            'version' => '0.2.1.0-alpha1796238468',
-            'reference' => '428b5b873161d995bccd70978370504bb0017e43',
+            'pretty_version' => '0.2.1-alpha.1796743663',
+            'version' => '0.2.1.0-alpha1796743663',
+            'reference' => '1a6a48532f1518c2806e94a30f1bed4d1f31c41c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-rtc',
             'aliases' => array(),

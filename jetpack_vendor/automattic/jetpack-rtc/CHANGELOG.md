@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- PingHub: Require the ID of the post being edited when issuing a token, and check that the user can edit that post.
 - Update package dependencies.
 
 ## [0.2.0] - 2026-10-14
