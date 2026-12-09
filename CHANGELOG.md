@@ -55,6 +55,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Describe features in WordPress.com's own words through the feature definitions filter.
 - My Jetpack: Hide the WordPress.com Reader row from Features, since WordPress.com keeps the Reader on.
 - My Jetpack: Link each feature's documentation to WordPress.com support.
+- My Jetpack: Offer no upgrade on staging and fully managed agency sites, which can't buy a plan.
 - My Jetpack: Send the plan purchase link to WordPress.com's plan upgrade flow, hiding it where there is no plan to upgrade to, and the plan manage link to the site's WordPress.com purchases, hiding both on staging and agency-managed sites.
 - My Jetpack: Send the Social and Podcast upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
 - My Jetpack: Send the VideoPress and Forms upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
