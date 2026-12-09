@@ -13,7 +13,7 @@ const WPCOMSH_OLD_AUTHOR_SLUG_META = 'wpcomsh_old_author_slug';
 /**
  * Remembers a user's previous author slug when it changes, such as after a WordPress.com username change.
  *
- * @since 10.1.0-alpha
+ * @since 11.0.0-alpha
  *
  * @param int     $user_id       ID of the updated user.
  * @param WP_User $old_user_data The user before the update.
@@ -45,7 +45,7 @@ add_action( 'profile_update', 'wpcomsh_record_old_author_slug', 10, 2 );
 /**
  * Finds where a request for an author slug the author no longer holds should go.
  *
- * @since 10.1.0-alpha
+ * @since 11.0.0-alpha
  *
  * @return string|null The current author archive or feed URL, or null when no user left that slug.
  */
@@ -97,7 +97,7 @@ function wpcomsh_get_old_author_slug_redirect_url() {
 /**
  * Redirects an author slug the author no longer holds to their current one.
  *
- * @since 10.1.0-alpha
+ * @since 11.0.0-alpha
  */
 function wpcomsh_redirect_old_author_slug() {
 	$url = wpcomsh_get_old_author_slug_redirect_url();

@@ -1,6 +1,6 @@
 # Changelog
 
-## 10.1.0-alpha - unreleased
+## 11.0.0-alpha - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
@@ -43,6 +43,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Stop warning about the connection owner on the Delete Users screen, where the owner cannot be deleted.
 - Connection: Use one wording on the Connectors screen for the consent notice shown before connecting, for Offline Mode, and for the ownership lock.
 - Enable wp-admin JS error reporting for all Atomic sites in the React 19 rollout.
+- General: Update minimum WordPress version to 7.1, tested up to 7.2.
 - Help Center: Use the WordPress 7.2 help icon in the admin bar.
 - Holiday Snow: Hide the snow for visitors who ask for reduced motion.
 - Improve performance of site sticker checks.
