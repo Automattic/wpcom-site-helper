@@ -27,6 +27,7 @@ This is an alpha version! The changes listed here are not final.
 - Plugins: Show the WordPress.com team's favorite plugins at the top of the Featured tab on Add Plugins.
 - Protect: Add a Protect page to wp-admin, offering an upgrade for sites whose plan does not include it.
 - Redirect author links that use an author's previous slug, such as after a WordPress.com username change, to their current author page.
+- Storage: Explain that VideoPress videos don’t count toward the upload limit.
 - Themes: Announce when a WordPress.com theme is installed, so it can be tracked.
 - WooCommerce Analytics: Answer storefront tracking requests before plugins load, so each page view costs the site less.
 
