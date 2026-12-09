@@ -72,6 +72,7 @@ This is an alpha version! The changes listed here are not final.
 - Protect: Show Protect in the Jetpack menu beside Scan, land on it after upgrading, and show that it is being set up while a newly moved site finishes connecting.
 - Scan: Stop emptying the Jetpack scan state now that Jetpack hides threat alerts itself.
 - Settings: Keep Jetpack settings on Jetpack › Settings until their new locations are documented.
+- Settings: Move Jetpack settings from Jetpack › Settings to their new places in My Jetpack and on the Monetize page.
 - Stats: Keep proxy tracking on for WooCommerce store events while Stats v2 runs.
 - Stats: Retire the classic Stats page on Atomic sites, so Stats opens Stats v2 and old Stats links lead there.
 - Stats: Turn on the WooCommerce Stats feature flag, so stores keep the WooCommerce tab.
