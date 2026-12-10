@@ -60,6 +60,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Send the plan purchase link to WordPress.com's plan upgrade flow, hiding it where there is no plan to upgrade to, and the plan manage link to the site's WordPress.com purchases, hiding both on staging and agency-managed sites.
 - My Jetpack: Send the Social and Podcast upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
 - My Jetpack: Send the VideoPress and Forms upgrades to the WordPress.com plans that include them, not to Jetpack's pricing.
+- My Jetpack: Stop offering a Jetpack CRM upgrade on WordPress.com, where no plan includes it.
 - On WordPress 7.2 beta builds, also ignore a Gutenberg plugin older than 24.3, the Gutenberg version bundled in WordPress 7.2.
 - Plugins: Price Marketplace plugins by the month on Add Plugins, with the yearly price and its saving below, and start their checkout on the monthly term.
 - Plugins: Show the plugin whose name or slug matches a search exactly first on the Add Plugins screen, ahead of Marketplace plugins.
