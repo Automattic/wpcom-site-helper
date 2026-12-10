@@ -56,9 +56,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-agents-manager' => array(
-            'pretty_version' => '0.12.15-alpha.1796915388',
-            'version' => '0.12.15.0-alpha1796915388',
-            'reference' => 'e09e57d2b15d4067ef02a2ef8805577c604f0b5c',
+            'pretty_version' => '0.12.15',
+            'version' => '0.12.15.0',
+            'reference' => 'a45ac96e581224615e6b2a3a28e71e028ebeaf6e',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-agents-manager',
             'aliases' => array(),
@@ -256,7 +256,7 @@
         'automattic/jetpack-mu-wpcom' => array(
             'pretty_version' => '6.12.0-alpha.1796929713',
             'version' => '6.12.0.0-alpha1796929713',
-            'reference' => 'c20bfa6cb16603eb750b9013a8d78adf583b8d95',
+            'reference' => '417a218d71f6dd892837595b671ee8854c3815bb',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-mu-wpcom',
             'aliases' => array(),
