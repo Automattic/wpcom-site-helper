@@ -910,6 +910,7 @@ class ComposerStaticInit26841ac2064774301cbe06d174833bfc_wpcomshⓥ11_0_0_alpha
         'WPCOM_Features' => __DIR__ . '/../..' . '/wpcom-features/class-wpcom-features.php',
         'WPCOM_Freshly_Pressed_Widget' => __DIR__ . '/../..' . '/widgets/class-wpcom-freshly-pressed-widget.php',
         'WPCOM_REST_API_V2_Endpoint_Jetpack_Launch_Site' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-jetpack-launch-site.php',
+        'WPCOM_REST_API_V2_Endpoint_Jetpack_Woo_Bundle_Extensions' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-jetpack-woo-bundle-extensions.php',
         'WPCOM_REST_API_V2_Endpoint_Launchpad' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-launchpad.php',
         'WPCOM_REST_API_V2_Endpoint_Launchpad_Navigator' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-launchpad-navigator.php',
         'WPCOM_REST_API_V2_Endpoint_PayPal_Onboarding' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-paypal-onboarding.php',
