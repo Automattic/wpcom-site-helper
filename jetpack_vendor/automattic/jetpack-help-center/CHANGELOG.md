@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add an endpoint that streams replies from the support bots.
+- Add the `/help-center/zendesk/classify-chat` endpoint so the Help Center can tag a support conversation when it creates it.
 
 ### Changed
 - Use the WordPress 7.2 help icon for the admin bar entry point.
