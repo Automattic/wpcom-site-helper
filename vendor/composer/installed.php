@@ -200,9 +200,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-help-center' => array(
-            'pretty_version' => '0.5.0',
-            'version' => '0.5.0.0',
-            'reference' => '753a55ba6ce3ca78d0749b14d1ed5511d53b59f2',
+            'pretty_version' => '0.5.1-alpha.1796993911',
+            'version' => '0.5.1.0-alpha1796993911',
+            'reference' => '36707683c96d9419b0703f28ecdc41d15c4b1086',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-help-center',
             'aliases' => array(),
@@ -256,7 +256,7 @@
         'automattic/jetpack-mu-wpcom' => array(
             'pretty_version' => '6.13.0-alpha.1796988129',
             'version' => '6.13.0.0-alpha1796988129',
-            'reference' => '0129d0dab83eb1113aa7a4df5be93d594b5f6376',
+            'reference' => 'b4bd93048146121c7cda4325ee026b8bd3c0df7e',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-mu-wpcom',
             'aliases' => array(),
