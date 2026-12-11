@@ -5,6 +5,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- Private Site: Give logged-out REST API requests the same response for all content.
 - Share Post: Use a plain text title in drafts created from share links.
 
 ## 11.0.0 - 2026-12-11
