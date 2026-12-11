@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 
 ### Fixed
+- Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
 - Private Site: Check access again when the logged-in user changes during a request.
 - Private Site: Give logged-out REST API requests the same response for all content.
 - Share Post: Use a plain text title in drafts created from share links.

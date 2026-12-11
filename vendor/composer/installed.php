@@ -398,9 +398,9 @@
             'dev_requirement' => false,
         ),
         'automattic/wc-calypso-bridge' => array(
-            'pretty_version' => 'v2.11.11',
-            'version' => '2.11.11.0',
-            'reference' => 'b9e63d6daa6c329acab044f23e39074838404fa4',
+            'pretty_version' => 'v2.11.12',
+            'version' => '2.11.12.0',
+            'reference' => '6d0c7711037b57c18cb6bbaeafa712aade290628',
             'type' => 'library',
             'install_path' => __DIR__ . '/../automattic/wc-calypso-bridge',
             'aliases' => array(),
