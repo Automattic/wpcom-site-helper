@@ -5,13 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.2.1-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.2.1] - 2026-12-11
 ### Changed
-- PingHub: Require the ID of the post being edited when issuing a token, and check that the user can edit that post.
-- Update package dependencies.
+- PingHub: Require the ID of the post being edited when issuing a token, and check that the user can edit that post. [#55927]
+- Update package dependencies. [#53004] [#53806] [#53869] [#54118] [#54512] [#54703] [#55595] [#55619] [#55621]
 
 ## [0.2.0] - 2026-10-14
 ### Added
@@ -57,5 +54,5 @@ This is an alpha version! The changes listed here are not final.
 - PingHub: support root/comment entity type so collaborative notes sync in real time over WebSockets [#47833]
 - Skip attachment entities in PingHub provider to avoid excessive WebSocket connections on media-heavy sites [#47917]
 
-[0.2.1-alpha]: https://github.com/Automattic/jetpack-rtc/compare/v0.2.0...v0.2.1-alpha
+[0.2.1]: https://github.com/Automattic/jetpack-rtc/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/Automattic/jetpack-rtc/compare/v0.1.0...v0.2.0
