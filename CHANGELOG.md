@@ -1,8 +1,11 @@
 # Changelog
 
-## 11.0.1-alpha - unreleased
+## 11.1.0-alpha - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 
 ### Fixed
 - Private Site: Give logged-out REST API requests the same response for all content.

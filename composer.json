@@ -14,7 +14,7 @@
 		"automattic/jetpack-composer-plugin": "^5.0.1",
 		"automattic/jetpack-config": "^4.0.1",
 		"automattic/jetpack-post-list": "^0.10.15",
-		"automattic/jetpack-mu-wpcom": "^6.12.1-alpha",
+		"automattic/jetpack-mu-wpcom": "^6.13.0-alpha",
 		"tubalmartin/cssmin": "^4.1",
 		"automattic/jetpack-explat": "^0.6.9"
 	},
@@ -107,7 +107,7 @@
 			"automattic/jetpack-autoloader": true,
 			"automattic/jetpack-composer-plugin": true
 		},
-		"autoloader-suffix": "26841ac2064774301cbe06d174833bfc_wpcomshⓥ11_0_1_alpha"
+		"autoloader-suffix": "26841ac2064774301cbe06d174833bfc_wpcomshⓥ11_1_0_alpha"
 	},
 	"extra": {
 		"mirror-repo": "Automattic/wpcom-site-helper",
