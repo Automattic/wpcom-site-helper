@@ -1,5 +1,12 @@
 # Changelog
 
+## 11.0.1-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- Share Post: Use a plain text title in drafts created from share links.
+
 ## 11.0.0 - 2026-12-11
 ### Added
 - Abilities: Let agents read block schemas and content guidelines on the site. [#55782]
