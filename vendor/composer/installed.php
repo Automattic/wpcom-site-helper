@@ -47,9 +47,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-admin-ui' => array(
-            'pretty_version' => '0.18.0',
-            'version' => '0.18.0.0',
-            'reference' => 'ad57b09deba840b1cc6b15ff83922fe1b90e4341',
+            'pretty_version' => '0.18.1-alpha.1797020749',
+            'version' => '0.18.1.0-alpha1797020749',
+            'reference' => '0e0d87476746b0424dbd16c19c6736cdcfeef759',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-admin-ui',
             'aliases' => array(),
@@ -85,7 +85,7 @@
         'automattic/jetpack-blaze' => array(
             'pretty_version' => '0.30.4',
             'version' => '0.30.4.0',
-            'reference' => '99cbf24d3e71805062ffe97963bfff0dc9f784cb',
+            'reference' => 'e70c0022ff1ab50fc73f85bc221f83419fb7ed52',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-blaze',
             'aliases' => array(),
@@ -148,7 +148,7 @@
         'automattic/jetpack-connection' => array(
             'pretty_version' => '9.22.0-alpha.1796974295',
             'version' => '9.22.0.0-alpha1796974295',
-            'reference' => '36e0d643af69b3459925727d3ae732672fc28cd5',
+            'reference' => '68f51e4f0d47808c7f98adb19ec3e92f506938bf',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -337,7 +337,7 @@
         'automattic/jetpack-stats-admin' => array(
             'pretty_version' => '0.42.0',
             'version' => '0.42.0.0',
-            'reference' => 'f716973ef10dd1164c10cd65871c19c0769d9f57',
+            'reference' => '72a769c0424f7fce62d60ae8aa14fa4a5b4a7d0a',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-stats-admin',
             'aliases' => array(),
