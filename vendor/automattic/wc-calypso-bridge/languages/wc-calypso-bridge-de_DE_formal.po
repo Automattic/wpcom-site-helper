@@ -7,258 +7,258 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-03-27T12:21:50+00:00\n"
-"PO-Revision-Date: 2024-01-09 14:10:04+0000\n"
-"Language: fr_CH\n"
+"POT-Creation-Date: 2026-12-14T07:13:09+00:00\n"
+"PO-Revision-Date: 2026-11-09 11:49:21+0000\n"
+"Language: de\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: GlotPress/2.4.0-alpha\n"
 
 #: includes/class-wc-calypso-bridge-coming-soon.php:197
 msgid "Looking to launch your site? Please visit <a href=\"%s\">this link</a> to get started."
-msgstr "Vous souhaitez lancer votre site ? Consultez <a href=\"%s\">ce lien</a> pour commencer."
+msgstr "Du möchtest deine Website veröffentlichen? Rufe <a href=\"%s\">diesen Link</a> auf, um anzufangen."
 
 #: includes/class-wc-calypso-bridge-coming-soon.php:151
 msgid "There was a problem trying to update site visibility."
-msgstr "Un problème est survenu lors de la mise à jour de la visibilité du site."
+msgstr "Beim Aktualisieren der Sichtbarkeit deiner Website ist ein Problem aufgetreten."
 
 #: includes/tasks/class-wc-calypso-task-get-paid-with-stripe.php:38
 msgid "Set up Stripe payments to accept credit card payments in your store. You'll need a Stripe account to get started"
-msgstr "Configurez les paiements Stripe pour accepter les paiements par carte bancaire dans votre boutique. Il vous faut un compte Stripe pour vous lancer"
+msgstr "Richte Stripe-Zahlungen ein, um Kreditkartenzahlungen in deinem Shop zu akzeptieren. Du benötigst ein Stripe-Konto, um loszulegen"
 
 #: includes/tasks/class-wc-calypso-task-get-paid-with-stripe.php:29
 #: includes/tasks/class-wc-calypso-task-get-paid-with-stripe.php:74
 msgid "Get paid with Stripe"
-msgstr "Recevoir des paiements avec Stripe"
+msgstr "Mit Stripe Zahlungen erhalten"
 
 #: includes/tasks/class-wc-calypso-task-get-paid-with-paypal.php:38
 msgid "Set up PayPal payments to accept credit card payments in your store. You'll need a PayPal account to get started"
-msgstr "Configurez les paiements PayPal pour accepter les paiements par carte bancaire dans votre boutique. Il vous faut un compte PayPal pour vous lancer"
+msgstr "Richte PayPal-Zahlungen ein, um Kreditkartenzahlungen in deinem Shop zu akzeptieren. Du benötigst ein PayPal-Konto, um loszulegen"
 
 #: includes/tasks/class-wc-calypso-task-get-paid-with-paypal.php:29
 #: includes/tasks/class-wc-calypso-task-get-paid-with-paypal.php:76
 msgid "Get paid with PayPal"
-msgstr "Recevoir des paiements avec PayPal"
+msgstr "Mit PayPal Zahlungen erhalten"
 
 #. translators: %s: trial plan name, e.g. Entrepreneur
 #: includes/notes/class-wc-calypso-bridge-free-trial-welcome.php:39
 msgid "Your %s free trial has just started"
-msgstr "Votre essai gratuit du plan %s vient de débuter"
+msgstr "Dein kostenloser %s-Testzeitraum hat gerade begonnen"
 
 #: includes/tasks/class-wc-calypso-task-get-paid-with-square.php:38
 msgid "Set up Square payments to accept credit card payments in your store. You'll need a Square account to get started"
-msgstr "Configurez les paiements Square pour accepter les paiements par carte bancaire dans votre boutique. Il vous faut un compte Square pour vous lancer"
+msgstr "Richte Square Payments ein, um Kreditkartenzahlungen in deinem Shop zu akzeptieren. Du benötigst ein Square-Konto, um loszulegen."
 
 #: includes/tasks/class-wc-calypso-task-get-paid-with-square.php:29
 #: includes/tasks/class-wc-calypso-task-get-paid-with-square.php:71
 msgid "Get paid with Square"
-msgstr "Recevoir vos paiements avec Square"
+msgstr "Mit Square bezahlt werden"
 
 #: includes/class-wc-calypso-bridge-setup.php:424
 msgid "News"
-msgstr "Nouvelles"
+msgstr "News"
 
 #: includes/notes/class-wc-calypso-bridge-free-trial-welcome.php:56
 msgid "Create your first product"
-msgstr "Créer votre premier produit"
+msgstr "Erstelle dein erstes Produkt"
 
 #: includes/notes/class-wc-calypso-bridge-free-trial-welcome.php:43
 msgid "Welcome to your 14-day free trial of the %s plan – everything you need to start and grow a successful online business, all in one place. The journey toward your first sale has just begun! Ready to explore?"
-msgstr "Bienvenue dans votre essai gratuit de 14 jours du plan %s : tout ce dont vous avez besoin pour lancer et développer une activité en ligne prospère, en un seul endroit. Le cheminement vers votre première vente vient de commencer ! Envie de découvrir ?"
+msgstr "Willkommen zum 14-tägigen Testzeitraum für den %s-Tarif. Damit hast du alles, was du brauchst, um ein erfolgreiches Online-Geschäft zu starten und auszubauen, an einem zentralen Ort. Jetzt bist du auf dem Weg zu deinem ersten Verkauf! Bereit, mehr zu entdecken?"
 
 #: includes/notes/class-wc-calypso-bridge-choose-domain.php:146
 msgid "Choose a domain"
-msgstr "Choisissez un domaine."
+msgstr "Wähle eine Domain"
 
 #: includes/notes/class-wc-calypso-bridge-choose-domain.php:138
 msgid "Ready to make that perfect domain yours?"
-msgstr "Vous avez envie que ce domaine parfait soit à vous ?"
+msgstr "Bereit, dir diese perfekte Domain zu sichern?"
 
 #: includes/notes/class-wc-calypso-bridge-choose-domain.php:136
 msgid "A short, easy-to-remember domain name is a must-have for your store. It makes it simpler for customers to find you online, reinforces your brand identity, and helps establish trust."
-msgstr "Un nom de domaine concis et facile à mémoriser est indispensable pour votre boutique. Il permet aux clients de vous trouver plus facilement en ligne, consolide l’identité de votre marque et contribue à instaurer la confiance."
+msgstr "Ein kurzer, leicht zu merkender Domainname ist unerlässlich für deinen Shop. Er erleichtert Kunden, dich online zu finden, stärkt deine Markenidentität und hilft dir, Vertrauen aufzubauen."
 
 #: includes/notes/class-wc-calypso-bridge-choose-domain.php:134
 msgid "Pick a domain for your new store"
-msgstr "Choisissez un domaine pour votre nouvelle boutique"
+msgstr "Wähle eine Domain für deinen Shop aus"
 
 #: includes/class-wc-calypso-bridge-plugins.php:181
 msgid "WooCommerce cannot be deactivated on this plan."
-msgstr "Impossible de désactiver WooCommerce dans ce plan."
+msgstr "WooCommerce kann in diesem Tarif nicht deaktiviert werden."
 
 #: includes/class-wc-calypso-bridge-setup.php:324
 msgctxt "Page slug"
 msgid "refund_returns"
-msgstr "remboursements_retours"
+msgstr "rückerstattung_rückgaben"
 
 #: includes/class-wc-calypso-bridge-setup.php:323
 msgctxt "Page slug"
 msgid "my-account"
-msgstr "mon-compte"
+msgstr "mein-konto"
 
 #: includes/class-wc-calypso-bridge-setup.php:322
 msgctxt "Page slug"
 msgid "checkout"
-msgstr "commander"
+msgstr "kasse"
 
 #: includes/class-wc-calypso-bridge-setup.php:321
 msgctxt "Page slug"
 msgid "cart"
-msgstr "panier"
+msgstr "warenkorb"
 
 #: includes/class-wc-calypso-bridge-setup.php:320
 msgctxt "Page slug"
 msgid "shop"
-msgstr "boutique"
+msgstr "shop"
 
 #: includes/class-wc-calypso-bridge-fse.php:52
 msgctxt "Template name"
 msgid "Blog Home"
-msgstr "Page d’accueil du blog"
+msgstr "Blog-Startseite"
 
 #: includes/class-wc-calypso-bridge-coming-soon.php:186
 msgid "You’re currently using a free trial! To get access to the full range of features, please <a href=\"%s\">upgrade to a paid plan</a>."
-msgstr "Vous utilisez actuellement une version d’essai gratuite ! Pour accéder à l’ensemble des fonctionnalités, <a href=\"%s\">passez à un plan payant</a>."
+msgstr "Du befindest dich derzeit in einem kostenlosen Testzeitraum! Bitte führe ein <a href=\"%s\">Upgrade auf einen kostenpflichtigen Tarif</a> durch, um Zugang zu allen Funktionen zu erhalten."
 
 #: includes/templates/html-admin-page-addons-landing-page.php:27
 msgid "Browse Extensions"
-msgstr "Parcourir les extensions"
+msgstr "Erweiterungen durchsuchen "
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:95
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:132
 msgid "Add your products. Show off your products or services and get ready to start selling – add your product info, images, and descriptions."
-msgstr "Ajoutez vos produits. Mettez vos produits ou services en valeur et préparez-vous à les vendre : ajoutez des informations sur vos produits, des images et des descriptions."
+msgstr "Füge deine Produkte hinzu. Präsentiere deine Produkte oder Dienstleistungen und beginne mit dem Verkauf. Füge Produktinformationen, -bilder und -beschreibungen hinzu."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:89
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:126
 msgid "Import your products. Show off your products or services and get ready to start selling – import your existing product info, images, and descriptions."
-msgstr "Importez vos produits. Mettez vos produits ou services en valeur et préparez-vous à les vendre : importez les informations existantes sur vos produits, des images et des descriptions."
+msgstr "Importiere deine Produkte. Präsentiere deine Produkte oder Dienstleistungen und beginne mit dem Verkauf. Importiere vorhandene Produktinformationen, -bilder und -beschreibungen."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:79
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:116
 msgid "Add products"
-msgstr "Ajouter des produits"
+msgstr "Produkte hinzufügen"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:76
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:113
 msgid "Import products"
-msgstr "Importer des produits"
+msgstr "Produkte importieren"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:66
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:103
 msgid "Add your products"
-msgstr "Ajouter vos produits"
+msgstr "Ihre Produkte hinzufügen"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:63
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:100
 msgid "Import your products"
-msgstr "Importer vos produits"
+msgstr "Importieren Sie Ihre Produkte"
 
 #: includes/tasks/class-wc-calypso-task-appearance.php:59
 msgid "Choose theme"
-msgstr "Choisir un thème"
+msgstr "Wählen Sie ein Theme"
 
 #: includes/tasks/class-wc-calypso-task-appearance.php:38
 msgid "Choose a theme that best fits your brand's look and feel, then make it your own. Change the colors, add your logo, and create pages."
-msgstr "Choisissez le thème qui correspond le mieux à l’image de votre marque, puis personnalisez-le. Changez les couleurs, ajoutez votre logo et créez des pages."
+msgstr "Wählen Sie ein Theme aus, das gut zum Erscheinungsbild Ihrer Marke passt, und verändern Sie es nach Ihren Wünschen. Ändern Sie die Farben, fügen Sie Ihr Logo hinzu und erstellen Sie Seiten."
 
 #: includes/tasks/class-wc-calypso-task-appearance.php:29
 msgid "Choose your theme"
-msgstr "Choisir votre thème"
+msgstr "Wählen Sie Ihr Theme"
 
 #: includes/free-trial/class-wc-calypso-bridge-free-trial-plugins-screen.php:60
 #: includes/free-trial/class-wc-calypso-bridge-free-trial-plugins-screen.php:62
 #: build/index.js:11
 msgid "Plugins"
-msgstr "Extensions"
+msgstr "Plugins"
 
-#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:398
+#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:402
 msgid "Restore"
-msgstr "Restaurer"
+msgstr "Wiederherstellen"
 
-#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:390
+#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:394
 msgid "\"Things to do next\""
-msgstr "« Étapes suivantes »"
+msgstr "„Nächste Schritte“"
 
-#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:390
+#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:394
 msgid "Setup task list"
-msgstr "Liste des tâches de configuration"
+msgstr "Liste mit Einrichtungsaufgaben"
 
-#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:389
+#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:393
 msgid "Restore the visibility of the \"Things to do next\" Task List."
-msgstr "Rétablir la visibilité de la liste des tâches « Étapes suivantes »."
+msgstr "Mache die „Nächste Schritte“-Aufgabenliste wieder sichtbar."
 
-#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:389
+#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:393
 msgid "Restore the visibility of the primary onboarding Task List."
-msgstr "Rétablir la visibilité de la liste principale des tâches d’accueil."
+msgstr "Mache die Aufgabenliste für die erste Einführung wieder sichtbar."
 
-#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:320
+#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:324
 msgid "Use these options to restore the visibility of the onboarding Task Lists in the WooCommerce Home."
-msgstr "Utilisez ces options pour rétablir la visibilité des listes de tâches d’accueil sur la page d’accueil de WooCommerce."
+msgstr "Nutze diese Optionen, um die Aufgabenliste für die Einführung auf der WooCommerce-Startseite wieder sichtbar zu machen."
 
-#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:318
+#: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:322
 msgid "Onboarding"
-msgstr "Intégration"
+msgstr "Einführung"
 
 #: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:197
 msgid "A custom navigation experience that is optimized for selling."
-msgstr "Une expérience de navigation personnalisée et optimisée pour la vente."
+msgstr "Ein individuelles Navigationserlebnis, das für den Verkauf optimiert ist."
 
 #: includes/templates/html-admin-page-addons-landing-page.php:77
 msgid "Tips, tricks, and ecommerce inspiration from our blog."
-msgstr "Conseils, astuces et inspiration eCommerce de notre blog."
+msgstr "Tipps, Tricks und E-Commerce-Inspiration aus unserem Blog."
 
 #: includes/templates/html-admin-page-addons-landing-page.php:75
 #: includes/templates/html-admin-page-addons-landing-page.php:79
 msgid "Get inspired"
-msgstr "Trouver l’inspiration"
+msgstr "Lass dich inspirieren"
 
 #: includes/templates/html-admin-page-addons-landing-page.php:65
 msgid "Discover collections"
-msgstr "Découvrir les collections"
+msgstr "Sammlungen entdecken"
 
 #: includes/templates/html-admin-page-addons-landing-page.php:63
 msgid "Quickly get started with our curated extension collections."
-msgstr "Démarrer rapidement avec nos collections d’extensions sélectionnées."
+msgstr "Mit unseren kuratierten Sammlungen an Erweiterungen bist du schnell startklar."
 
 #: includes/templates/html-admin-page-addons-landing-page.php:61
 msgid "Curated collections"
-msgstr "Collections sélectionnées"
+msgstr "Kuratierte Sammlungen"
 
 #: includes/templates/html-admin-page-addons-landing-page.php:49
 msgid "Add extra features and functionality, or integrate with other platforms and tools."
-msgstr "Ajoutez des fonctionnalités supplémentaires ou intégrez-les à d’autres plateformes et outils."
+msgstr "Füge zusätzliche Features und Funktionen hinzu oder integriere andere Plattformen und Tools."
 
 #: includes/templates/html-admin-page-addons-landing-page.php:47
 msgid "Customize and extend"
-msgstr "Personnaliser et étendre"
+msgstr "Anpassen und Erweitern"
 
 #: includes/templates/html-admin-page-addons-landing-page.php:51
 msgid "Browse extensions"
-msgstr "Parcourir les extensions"
+msgstr "Erweiterungen durchsuchen"
 
 #: includes/templates/html-admin-page-addons-landing-page.php:19
 msgid "Customize your store to work perfectly for your business, with WooCommerce Extensions. Upgrade to a paid plan to gain access to hundreds of tools and features that can help you achieve your goals. Curious about what’s available? Browse our Extensions Marketplace."
-msgstr "Personnalisez votre boutique pour qu’elle fonctionne parfaitement pour votre entreprise, avec des extensions WooCommerce. Passez à un plan payant pour pouvoir accéder à des centaines d’outils et de fonctionnalités qui peuvent vous aider à atteindre vos objectifs. Envie de savoir ce qui est disponible ? Parcourez notre catalogue d’extensions."
+msgstr "Passe deinen Shop mit WooCommerce-Erweiterungen perfekt an deine geschäftlichen Anforderungen an. Mit einem Upgrade auf einen kostenpflichtigen Tarif erhältst du Zugang zu Hunderten von Tools und Funktionen, die dir dabei helfen, deine Ziele zu erreichen. Bist du neugierig, was es alles gibt? Durchsuche unseren Marktplatz für Erweiterungen."
 
 #: includes/templates/html-admin-page-addons-landing-page.php:15
 #: includes/templates/html-admin-page-addons-landing-page.php:32
 #: includes/templates/html-admin-page-addons-landing-page.php:35
 #: build/plugins.js:1
 msgid "Take your store to the next level, with extensions"
-msgstr "Passer votre boutique au niveau supérieur, avec des extensions"
+msgstr "Bringe deinen Shop mit Erweiterungen auf ein neues Level"
 
 #: includes/tasks/class-wc-calypso-task-launch-site.php:59
 msgid "1 minute"
-msgstr "1 minute"
+msgstr "1 Minute"
 
 #: includes/tasks/class-wc-calypso-task-launch-site.php:47
 msgid "It's time to celebrate! Ready to launch your store?"
-msgstr "L’heure de la fête est venue ! Prêt à lancer votre boutique ?"
+msgstr "Es ist an der Zeit, zu feiern! Bist du bereit, deinen Shop zu starten?"
 
 #: includes/tasks/class-wc-calypso-task-launch-site.php:35
 #: includes/tasks/class-wc-calypso-task-launch-site.php:38
 #: includes/tasks/class-wc-calypso-task-launch-site.php:68
 #: build/index.js:1
 msgid "Launch your store"
-msgstr "Lancez votre boutique"
+msgstr "Ihren Shop veröffentlichen"
 
 #: includes/tasks/class-wc-calypso-task-launch-site.php:32
 msgid "You've already launched your store"
-msgstr "Vous avez déjà lancé votre boutique"
+msgstr "Du hast deinen Shop bereits gestartet"
 
 #: includes/tasks/class-wc-calypso-task-add-domain.php:59
 #: includes/tasks/class-wc-calypso-task-appearance.php:50
@@ -267,26 +267,26 @@ msgstr "Vous avez déjà lancé votre boutique"
 #: includes/tasks/class-wc-calypso-task-get-paid-with-stripe.php:65
 #: build/index.js:3
 msgid "2 minutes"
-msgstr "2 minutes"
+msgstr "2 Minuten"
 
 #: includes/tasks/class-wc-calypso-task-add-domain.php:47
 msgid "Add your domain name and make your store unique."
-msgstr "Ajoutez votre nom de domaine et rendez votre boutique unique."
+msgstr "Mache deinen Shop einzigartig, indem du deinen Domainnamen hinzufügst."
 
 #: includes/tasks/class-wc-calypso-task-add-domain.php:38
 msgid "Domain"
-msgstr "Domaine"
+msgstr "Domain"
 
 #: includes/tasks/class-wc-calypso-task-add-domain.php:35
 #: includes/tasks/class-wc-calypso-task-add-domain.php:94
 #: build/index.js:1
 #: build/index.js:3
 msgid "Add a domain"
-msgstr "Ajouter un domaine"
+msgstr "Domain hinzufügen"
 
 #: includes/tasks/class-wc-calypso-task-add-domain.php:32
 msgid "You added your domain"
-msgstr "Vous avez ajouté votre domaine"
+msgstr "Du hast deine Domain hinzugefügt"
 
 #: includes/free-trial/class-wc-calypso-bridge-free-trial-plan-picker-banner.php:77
 msgid ""
@@ -295,7 +295,7 @@ msgid ""
 "\t\t"
 msgstr ""
 "\n"
-"\t\t\tPour le moment, vous êtes la seule personne à pouvoir voir votre boutique. Pour rendre votre boutique accessible à tous, <a href='%s' id='banner_button'>passez à un plan payant</a>.\n"
+"\t\t\tIm Moment kannst nur du deinen Shop sehen. Führe ein <a href='%s' id='banner_button'>Upgrade auf einen kostenpflichtigen Tarif</a> durch, um deinen Shop für alle verfügbar zu machen.\n"
 "\t\t"
 
 #: includes/free-trial/class-wc-calypso-bridge-free-trial-orders-notice.php:49
@@ -305,58 +305,58 @@ msgstr ""
 #: build/marketing.js:1
 #: build/plugins.js:1
 msgid "Upgrade now"
-msgstr "Mettre à niveau"
+msgstr "Jetzt Upgrade durchführen"
 
 #: includes/free-trial/class-wc-calypso-bridge-free-trial-orders-notice.php:45
 msgid "During the trial period you can only place test orders! To receive orders from customers, upgrade to a paid plan and you'll be ready to start selling."
-msgstr "Pendant la période d’essai, vous ne pouvez passer que des commandes de test ! Pour recevoir des commandes des clients, passez à un plan payant. Vous pourrez alors commencer à vendre."
+msgstr "Während des Gratis-Tests kannst du nur Testbestellungen aufgeben! Um Bestellungen von Kunden zu erhalten, führe ein Upgrade auf einen kostenpflichtigen Tarif durch, und schon kannst du mit dem Verkaufen beginnen."
 
 #: includes/free-trial/class-wc-calypso-bridge-free-trial-orders-notice.php:43
 msgid "Start selling to everyone"
-msgstr "Commencer à vendre à tout le monde"
+msgstr "Beginne mit dem Verkauf an alle"
 
 #: includes/class-wc-calypso-bridge-setup.php:422
 msgid "My Account"
-msgstr "Mon Compte:"
+msgstr "Mein Konto"
 
 #: includes/class-wc-calypso-bridge-setup.php:420
 msgid "Contact"
-msgstr "contact"
+msgstr "Kontakt"
 
 #: includes/class-wc-calypso-bridge-fse.php:53
 #: includes/class-wc-calypso-bridge-setup.php:411
 msgid "Home"
-msgstr "Accueil"
+msgstr "Startseite"
 
-#: includes/class-wc-calypso-bridge-setup-tasks.php:60
+#: includes/class-wc-calypso-bridge-setup-tasks.php:59
 msgid "This site has already been launched"
-msgstr "Ce site a déjà été lancé"
+msgstr "Diese Website wurde bereits veröffentlicht"
 
-#: includes/class-wc-calypso-bridge-setup-tasks.php:55
+#: includes/class-wc-calypso-bridge-setup-tasks.php:54
 msgid "You don't have permissions to launch this site"
-msgstr "Vous n’êtes pas autorisé à lancer ce site"
+msgstr "Du bist nicht berechtigt, diese Website zu veröffentlichen"
 
 #. translators: %s is the plans URL
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:371
 msgid "Only Administrators and Store Managers can place orders during the free trial. If you are ready to accept payments from customers, <a href=\"%s\">upgrade to a paid plan</a>."
-msgstr "Seuls les administrateurs et les gérants de boutique peuvent passer des commandes pendant l’essai gratuit. Si vous êtes prêt à accepter les paiements des clients, <a href=\"%s\">passez à un plan payant</a>."
+msgstr "Nur Administratoren und Shop-Manager können während des Gratis-Tests Bestellungen aufgeben. Wenn du bereit bist, Zahlungen von Kunden zu empfangen, führe ein <a href=\"%s\">Upgrade auf einen kostenpflichtigen Tarif</a> durch."
 
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:297
 msgid "There are no payment methods available. This may be an error on our side. Please contact us if you need any help placing your order."
-msgstr "Aucun moyen de paiement disponible. L'erreur vient peut-être de notre côté. Contactez-nous si vous avez besoin d’aide pour passer votre commande."
+msgstr "Es sind keine Zahlungsmethoden verfügbar. Dies könnte ein Fehler auf unserer Seite sein. Wenn du Hilfe beim Aufgeben deiner Bestellung benötigst, kannst du uns jederzeit kontaktieren."
 
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:283
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:315
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:322
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:330
 msgid "Your order could not be placed. Checkout functionality is currently enabled for preview purposes only."
-msgstr "Votre commande n’a pas pu être passée. Actuellement, la fonctionnalité de validation de commande est activée à des fins d’aperçu uniquement."
+msgstr "Deine Bestellung konnte nicht aufgegeben werden. Die Bezahlfunktion ist derzeit nur zu Vorschauzwecken aktiviert."
 
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:271
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:298
 #: includes/class-wc-calypso-bridge-free-trial-payment-restrictions.php:340
 msgid "This store is not ready to accept orders. Checkout functionality is currently enabled for preview purposes only."
-msgstr "Cette boutique n’est pas prête à accepter des commandes. Actuellement, la fonctionnalité de validation de commande est activée à des fins d’aperçu uniquement."
+msgstr "Dieser Shop ist nicht bereit, Bestellungen zu akzeptieren. Die Bezahlfunktion ist derzeit nur zu Vorschauzwecken aktiviert."
 
 #: includes/class-wc-calypso-bridge-woocommerce-admin-features.php:196
 msgid "Navigation"
@@ -370,13 +370,13 @@ msgstr "Automattic"
 #. Description of the plugin
 #: wc-calypso-bridge.php
 msgid "A feature plugin to provide ux enhancements for users of Store on WordPress.com."
-msgstr "Une extension de fonctionnalités destinée à améliorer l’expérience des utilisateurs de boutiques sur WordPress.com."
+msgstr "Ein Funktions-Plugin, das Benutzern von Store auf WordPress.com ein verbessertes Benutzererlebnis bietet."
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
 #: wc-calypso-bridge.php
 msgid "https://wordpress.com/"
-msgstr "http://wordpress.com/"
+msgstr "https://wordpress.com/"
 
 #. Plugin Name of the plugin
 #: wc-calypso-bridge.php
@@ -385,172 +385,168 @@ msgstr "WooCommerce Calypso Bridge"
 
 #: store-on-wpcom/inc/wc-calypso-bridge-cheque-defaults.php:16
 msgid "Make your check payable to..."
-msgstr "Faire un chèque à l'ordre de…"
+msgstr "Stelle den Scheck auf folgenden Namen aus …"
 
 #: store-on-wpcom/inc/wc-calypso-bridge-cheque-defaults.php:15
 msgid "Pay for this order by check."
-msgstr "Payer cette commande par chèque."
-
-#: store-on-wpcom/inc/wc-calypso-bridge-add-bacs-accounts.php:92
-msgid "An invalid setting value was passed."
-msgstr "Une valeur de paramètre non valide a été passée."
+msgstr "Zahle diese Bestellung mit einem Scheck."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:118
 msgid "Cannot create order note, please try again."
-msgstr "Impossible de créer une note de commande, veuillez essayer de nouveau."
+msgstr "Bestellhinweis kann nicht erstellt werden. Bitte versuchen Sie es nochmal."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:116
 msgid "Order details manually sent to customer."
-msgstr "Détails de la commande envoyés manuellement au client."
+msgstr "Die Auftragsdaten wurden manuell an den Kunden gesendet."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:107
 msgid "Invalid order ID."
-msgstr "ID de commande non valide."
+msgstr "Ungültige Bestellnummer."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:86
 msgid "WooCommerce"
-msgstr "Woocommerce"
+msgstr "WooCommerce"
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:70
 msgid "Sorry, you cannot view this resource."
-msgstr "Désolé, vous ne pouvez pas voir cette ressource."
+msgstr "Entschuldigung, Sie können diese Ressource nicht anzeigen."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:374
 msgid "Featured image for the product."
-msgstr "Image à la une du produit."
+msgstr "Beitragsbild für das Produkt."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:368
 msgid "Name of the product."
-msgstr "Nom du produit."
+msgstr "Name des Produkts."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:362
 msgid "ID of the product."
-msgstr "Identifiant du produit."
+msgstr "ID des Produkts."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:356
 msgid "Basic information on the product that the review is for."
-msgstr "Informations de base sur le produit auquel l’avis est destiné."
+msgstr "Grundlegende Informationen zum Produkt, auf das sich die Bewertung bezieht."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:349
 msgid "Status of the review"
-msgstr "État de l'avis"
+msgstr "Status der Bewertung"
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:343
 msgid "Shows if the reviewer bought the product or not."
-msgstr "Indique si d'évaluateur a acheté le produit ou non."
+msgstr "Zeigt an, ob der Bewertende das Produkt gekauft hat oder nicht."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:338
 msgid "URLs for the reviewer's avatar."
-msgstr "URL de l’avatar de d'évaluateur."
+msgstr "URLs für den Avatar des Rezensenten."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:333
 msgid "Reviewer email."
-msgstr "E-mail de d'évaluateur."
+msgstr "E-Mail-Adresse des Bewertenden."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:328
 msgid "Reviewer name."
-msgstr "Nom de d'évaluateur."
+msgstr "Name des Bewertenden."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:323
 msgid "Review rating (0 to 5)."
-msgstr "Note de l’avis (0 à 5)."
+msgstr "Bewertung (von 0 bis 5)."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:318
 msgid "The date the review was created, as GMT."
-msgstr "Date de création du commentaire, format GMT."
+msgstr "Das Datum, an dem die Bewertung erstellt wurde, als GMT."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:313
 msgid "The date the review was created, in the site's timezone."
-msgstr "La date à laquelle l'avis a été créé, dans le fuseau horaire du site."
+msgstr "Das Datum, an dem die Bewertung erstellt wurde (in der Zeitzone der Seite)."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:308
 msgid "The content of the review."
-msgstr "Le contenu de l'avis."
+msgstr "Der Inhalt der Bewertung."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:302
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:49
 msgid "Unique identifier for the resource."
-msgstr "Identifiant unique pour la ressource."
+msgstr "Eindeutige Kennung für die Ressource."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:281
 msgid "Limit results to those matching a string."
-msgstr "Limiter les résultats à ceux qui correspondent à une chaîne de caractères."
+msgstr "Ergebnisse auf alle begrenzen, die mit einer Zeichenkette übereinstimmen."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:274
 msgid "Limit result set to reviews assigned a specific product."
-msgstr "Limitez le jeu de résultats aux avis affectés à un produit spécifique."
+msgstr "Ergebnismenge auf Bewertungen begrenzen, denen ein bestimmtes Produkt zugewiesen ist."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:266
 msgid "Order sort attribute ascending or descending."
-msgstr "Le paramètre order trie les attributs dans l’ordre croissant ou décroissant."
+msgstr "Attribut für aufsteigende oder absteigende Sortierung."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:256
 msgid "Maximum number of items to be returned in result set."
-msgstr "Nombre maximal d’éléments à renvoyer dans le groupe de résultats."
+msgstr "Maximale Anzahl an Elementen, die im Ergebnissatz zurückgegeben werden."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:247
 msgid "Current page of the collection."
-msgstr "Page courante dans la collection."
+msgstr "Aktuelle Seite der Sammlung."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:240
 msgid "Limit result set to reviews with a specific status."
-msgstr "Limiter le jeu de résultats aux avis affectés à un état spécifique."
+msgstr "Ergebnismenge auf Bewertungen mit einem bestimmten Status begrenzen."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-mailchimp-settings-controller.php:111
 msgid "Sorry, you cannot edit this resource."
-msgstr "Désolé, vous ne pouvez pas modifier cette ressource."
+msgstr "Entschuldigung, Sie können diese Ressource nicht bearbeiten."
 
-#: store-on-wpcom/api/class-wc-calypso-bridge-data-counts-controller.php:278
+#: store-on-wpcom/api/class-wc-calypso-bridge-data-counts-controller.php:288
 msgid "Collection of review totals by comment status."
-msgstr "Ensemble des avis totaux par statut de commentaire."
+msgstr "Sammlung der Gesamtzahl der Bewertungen nach Kommentarstatus."
 
-#: store-on-wpcom/api/class-wc-calypso-bridge-data-counts-controller.php:272
+#: store-on-wpcom/api/class-wc-calypso-bridge-data-counts-controller.php:282
 msgid "Collection of product totals by stock status."
-msgstr "Ensemble des produits totaux par état de stock."
+msgstr "Sammlung der Gesamtzahl der Produkte nach Bestandsstatus."
 
-#: store-on-wpcom/api/class-wc-calypso-bridge-data-counts-controller.php:266
+#: store-on-wpcom/api/class-wc-calypso-bridge-data-counts-controller.php:276
 msgid "Collection of order totals by order status."
-msgstr "Ensemble des commandes totales par état de commande."
+msgstr "Sammlung der Gesamtzahl der Aufträge nach Auftragsstatus."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-data-counts-controller.php:60
 #: store-on-wpcom/api/class-wc-calypso-bridge-product-reviews-controller.php:63
 msgid "Sorry, you cannot list resources."
-msgstr "Désolé, vous ne pouvez pas lister les ressources."
+msgstr "Entschuldigung, es können keine Ressourcen aufgelistet werden."
 
 #: includes/class-wc-calypso-bridge-themes-setup.php:97
 msgid "You can change this text by editing the \"Parallax Hero\" Section via the \"Powerpack\" settings in the Customizer on the left hand side of your screen."
-msgstr "Vous pouvez modifier ce texte en modifiant la section « Parallax Hero » au moyen du paramètre « Powerpack » dans l’outil de personnalisation situé à gauche de l’écran."
+msgstr "Du kannst diesen Text ändern, indem du den Abschnitt „Parallax Hero“ über die Powerpack-Einstellungen im Customizer links auf deinem Bildschirm bearbeitest."
 
 #: includes/class-wc-calypso-bridge-themes-setup.php:97
 msgid "This is your homepage which is what most visitors will see when they first visit your shop."
-msgstr "Il s’agit de votre page d’accueil et de la page que la plupart des visiteurs verront lorsqu’ils accéderont à votre boutique pour la première fois."
+msgstr "Dies ist deine Startseite – also die Seite, die deinen Besuchern angezeigt wird, wenn sie deinen Shop zum ersten Mal besuchen."
 
 #: includes/class-wc-calypso-bridge-themes-setup.php:96
 msgid "Welcome"
-msgstr "Bienvenue"
+msgstr "Willkommen"
 
 #: store-on-wpcom/inc/wc-calypso-bridge-masterbar-menu.php:34
 msgid "Store"
-msgstr "Boutique"
+msgstr "Shop"
 
 #: includes/class-wc-calypso-bridge-addons.php:98
 msgid "WooCommerce extensions"
-msgstr "Extensions de WooCommerce"
+msgstr "WooCommerce-Erweiterungen"
 
 #. translators: %s: extensions count
 #: includes/class-wc-calypso-bridge-addons.php:90
 msgid "Extensions %s"
-msgstr "Extensions %s"
+msgstr "Erweiterungen %s"
 
 #. translators: %1$s is replaced with a link to WooCommerce.com
 #: includes/class-wc-calypso-bridge-footer-credits.php:66
 msgid "Powered by %1$s"
-msgstr "Opéré par %1$s"
+msgstr "Bereitgestellt von %1$s"
 
 #: includes/class-wc-calypso-bridge-themes-setup.php:128
 msgid "Built with Storefront &amp; WordPress.com"
-msgstr "Intègre Storefront et WordPress.com"
+msgstr "Erstellt mit Storefront und WordPress.com"
 
 #: includes/class-wc-calypso-bridge-themes-setup.php:128
 msgid "WordPress.com - The Best eCommerce Platform for WordPress"
-msgstr "WordPress.com - La meilleure plate-forme d’eCommerce pour WordPress"
+msgstr "WordPress.com – die beste eCommerce-Plattform für WordPress"

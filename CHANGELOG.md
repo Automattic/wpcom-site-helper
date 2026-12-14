@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
+- Commerce: Turn on Jetpack AI, Backup, Podcast, Protect and SEO for new stores, by updating wc-calypso-bridge to 2.11.13.
 - Private Site: Check access again when the logged-in user changes during a request.
 - Private Site: Give logged-out REST API requests the same response for all content.
 - Share Post: Use a plain text title in drafts created from share links.
