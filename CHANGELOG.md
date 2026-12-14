@@ -4,6 +4,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Security
+- Write: Keep text that looks like HTML as plain text, save nested container blocks separately, and drop unsupported video embeds when saving a post.
+
 ### Added
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 
