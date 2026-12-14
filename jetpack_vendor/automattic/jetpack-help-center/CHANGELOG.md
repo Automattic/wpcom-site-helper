@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Add a feature flag that, on WoA sites, runs the Help Center on WordPress.com, shown in a frame or in its own window.
+
 ### Removed
 - Remove the endpoint that streams replies from the support bots.
 
