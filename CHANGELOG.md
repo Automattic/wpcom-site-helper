@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
+- WPCOM Features: Add the stats-advanced-modules feature, matching WordPress.com.
 - WPCOM Features: Add the stats-full-history feature.
 
 ### Changed
