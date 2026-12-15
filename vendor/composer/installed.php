@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'automattic/custom-fonts' => array(
-            'pretty_version' => 'v3.0.7',
-            'version' => '3.0.7.0',
-            'reference' => '0c178a2751be66183cf78447f3a7b9ec14e7ac33',
+            'pretty_version' => 'v3.1.0',
+            'version' => '3.1.0.0',
+            'reference' => 'f0d0ac9ca12c3a0bc34a5ecfc80b16ff6e3de7e6',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../automattic/custom-fonts',
             'aliases' => array(),

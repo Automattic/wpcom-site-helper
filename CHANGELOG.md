@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 - Write: Keep text that looks like HTML as plain text, save nested container blocks separately, and drop unsupported video embeds when saving a post.
 
 ### Added
+- Custom Fonts: Add support for native font loading on Atomic.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 - WPCOM Features: Add the stats-advanced-modules feature, matching WordPress.com.
 - WPCOM Features: Add the stats-full-history feature.
