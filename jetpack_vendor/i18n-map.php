@@ -72,13 +72,17 @@ return array(
       'path' => 'jetpack_vendor/automattic/jetpack-jitm',
       'ver' => '5.1.16-alpha1797267417',
     ),
+    'jetpack-jwt' => array(
+      'path' => 'jetpack_vendor/automattic/jetpack-jwt',
+      'ver' => '0.3.2',
+    ),
     'jetpack-masterbar' => array(
       'path' => 'jetpack_vendor/automattic/jetpack-masterbar',
       'ver' => '0.30.9-alpha1797267417',
     ),
     'jetpack-mu-wpcom' => array(
       'path' => 'jetpack_vendor/automattic/jetpack-mu-wpcom',
-      'ver' => '6.13.0-alpha1797288763',
+      'ver' => '6.13.0-alpha1797293064',
     ),
     'jetpack-password-checker' => array(
       'path' => 'jetpack_vendor/automattic/jetpack-password-checker',

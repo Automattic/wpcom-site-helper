@@ -235,6 +235,15 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
+        'automattic/jetpack-jwt' => array(
+            'pretty_version' => '0.3.2',
+            'version' => '0.3.2.0',
+            'reference' => '4cb8a7532871cce64789f0d6e7a92d2f1510b4ce',
+            'type' => 'jetpack-library',
+            'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-jwt',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
         'automattic/jetpack-logo' => array(
             'pretty_version' => '4.0.2',
             'version' => '4.0.2.0',
@@ -254,9 +263,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-mu-wpcom' => array(
-            'pretty_version' => '6.13.0-alpha.1797288763',
-            'version' => '6.13.0.0-alpha1797288763',
-            'reference' => '3e03d03dd08c1674544d23c9b3b63cf11cf0eee6',
+            'pretty_version' => '6.13.0-alpha.1797293064',
+            'version' => '6.13.0.0-alpha1797293064',
+            'reference' => '044f9c0274a194507986ca216e2f0464f6ccd628',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-mu-wpcom',
             'aliases' => array(),
