@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Add a feature flag that, on WoA sites, runs the Help Center on WordPress.com, shown in a frame or in its own window.
 
+### Changed
+- Run the Help Center of every WoA site on WordPress.com, shown in a frame or in its own window.
+
 ### Removed
 - Remove the endpoint that streams replies from the support bots.
 
