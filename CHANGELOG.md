@@ -24,6 +24,7 @@ This is an alpha version! The changes listed here are not final.
 - Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
 - Commerce: Turn on Jetpack AI, Backup, Podcast, Protect and SEO for new stores, by updating wc-calypso-bridge to 2.11.13.
 - Fatal error email: Link to the site's WordPress.com dashboard instead of the request that caused the error.
+- My Jetpack: Show Akismet as enabled by the host instead of offering a switch that turns itself back on.
 - Private Site: Check access again when the logged-in user changes during a request.
 - Private Site: Give logged-out REST API requests the same response for all content.
 - Share Post: Use a plain text title in drafts created from share links.
