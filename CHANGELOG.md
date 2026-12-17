@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Help Center: Load it from WordPress.com in wp-admin and the editor, and open it in a separate window in browsers that block third-party cookies.
 - Incompatible Plugins: unblock SlimStat Analytics (wp-slimstat/wp-slimstat.php). Its default client-side tracking doesn't write to the database on page load, and 6.1.4 fixed the per-hit GeoIP option write.
+- Plugin Conflicts Guardian: raise the Atomic rollout to 5% of sites.
 - Themes: Show WordPress.com themes in a Marketplace tab on the Add Themes screen.
 - WPCOM Features: Grant Big Sky and Global Styles to Blogger plans.
 
