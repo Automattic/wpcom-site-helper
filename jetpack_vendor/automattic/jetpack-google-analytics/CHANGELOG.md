@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Security
+- Only output WooCommerce purchase tracking on the order-received page when the request carries the order's key, and the customer is logged in for orders tied to an account.
+
 ### Fixed
 - Skip loading the tracker on Simple sites once Google Analytics is turned off, so no "missing the tracking ID" comment is left in the page source.
 

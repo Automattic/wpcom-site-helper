@@ -5,6 +5,8 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Security
+- Google Analytics: Only send purchase tracking from the order-received page when the visitor has the order's key, and is logged in as the customer for account orders.
+- Locked Mode: Stop users from editing or deleting existing posts, pages and categories, or removing users, while Locked Mode is on.
 - Write: Keep text that looks like HTML as plain text, save nested container blocks separately, and drop unsupported video embeds when saving a post.
 
 ### Added
@@ -23,15 +25,22 @@ This is an alpha version! The changes listed here are not final.
 - WPCOM Features: Grant Big Sky and Global Styles to Blogger plans.
 
 ### Fixed
+- Block Editor: Check rgb() and rgba() colors in block styles more reliably, and keep comma-separated ones with decimal values.
 - Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
 - Commerce: Turn on Jetpack AI, Backup, Podcast, Protect and SEO for new stores, by updating wc-calypso-bridge to 2.11.13.
+- Content Options: Respect post access settings when showing blog excerpts.
+- Custom CSS: Apply a private site's visibility settings to its linked stylesheet.
 - Fatal error email: Link to the site's WordPress.com dashboard instead of the request that caused the error.
 - Images: Keep resized images at their chosen size after a site is transferred, instead of stretching them.
 - My Jetpack: Show Akismet as enabled by the host instead of offering a switch that turns itself back on.
+- Plugins: Always remove temporary files after checking an uploaded plugin.
 - Prevent repeated Login Protection math questions on newly transferred or reset Atomic sites.
 - Private Site: Check access again when the logged-in user changes during a request.
 - Private Site: Give logged-out REST API requests the same response for all content.
+- Recent Comments widget: Stop listing comments on posts that are no longer public, and on media attached to them.
 - Share Post: Use a plain text title in drafts created from share links.
+- Site Editor: Make the back button open the default dashboard page when the address of the page to return to is not valid.
+- WooCommerce: Limit plugin installs and activations during store setup on trial plans to the payment and tax plugins that setup uses.
 
 ## 11.0.0 - 2026-12-11
 ### Added
