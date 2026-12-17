@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Agents Manager: Respect the setting that turns off its site tools for AI agents in your browser. When the setting can't be read, the site tools stay off.
 - Custom Fonts: Add support for native font loading on Atomic.
+- Fatal error email: Name the wp-admin screen that crashed.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 - WPCOM Features: Add the stats-advanced-modules feature, matching WordPress.com.
 - WPCOM Features: Add the stats-full-history feature.
