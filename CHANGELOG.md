@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - Incompatible Plugins: unblock SlimStat Analytics (wp-slimstat/wp-slimstat.php). Its default client-side tracking doesn't write to the database on page load, and 6.1.4 fixed the per-hit GeoIP option write.
 - My Jetpack: Show accurate feature details for WordPress.com plans.
 - Plugin Conflicts Guardian: raise the Atomic rollout to 5% of sites.
+- Switch to hourly rolling releases.
 - Themes: Show WordPress.com themes in a Marketplace tab on the Add Themes screen.
 - WPCOM Features: Grant Big Sky and Global Styles to Blogger plans.
 
