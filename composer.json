@@ -13,10 +13,10 @@
 		"automattic/jetpack-autoloader": "^6.0.4",
 		"automattic/jetpack-composer-plugin": "^5.0.1",
 		"automattic/jetpack-config": "^4.0.1",
-		"automattic/jetpack-post-list": "^0.10.17-alpha",
+		"automattic/jetpack-post-list": "^0.10.17",
 		"automattic/jetpack-mu-wpcom": "^6.13.0-alpha",
 		"tubalmartin/cssmin": "^4.1",
-		"automattic/jetpack-explat": "^0.6.11-alpha"
+		"automattic/jetpack-explat": "^0.6.11"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
