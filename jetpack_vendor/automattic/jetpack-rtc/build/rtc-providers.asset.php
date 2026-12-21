@@ -4,5 +4,5 @@
 		'wp-hooks',
 		'wp-polyfill'
 	),
-	'version' => '2702408fee298eb466d4'
+	'version' => '43d715dac141968898df'
 );
