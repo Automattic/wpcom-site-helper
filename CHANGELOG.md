@@ -39,6 +39,7 @@ This is an alpha version! The changes listed here are not final.
 - Images: Load suitably sized images and show the Resolution setting for images uploaded before a site was transferred.
 - My Jetpack: Show Akismet as enabled by the host instead of offering a switch that turns itself back on.
 - Plugins: Always remove temporary files after checking an uploaded plugin.
+- Plugins: Exclude plugins managed by WordPress.com from the Auto-updates Disabled view.
 - Prevent repeated Login Protection math questions on newly transferred or reset Atomic sites.
 - Private Site: Check access again when the logged-in user changes during a request.
 - Private Site: Give logged-out REST API requests the same response for all content.
