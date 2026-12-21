@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - Write: Keep text that looks like HTML as plain text, save nested container blocks separately, and drop unsupported video embeds when saving a post.
 
 ### Added
+- Agents Manager: Add an experiment, off by default, that shows the AI chat on non-editor wp-admin screens when the site has the WordPress Agent on.
 - Agents Manager: Respect the setting that turns off its site tools for AI agents in your browser. When the setting can't be read, the site tools stay off.
 - Custom Fonts: Add support for native font loading on Atomic.
 - Fatal error email: Name the wp-admin screen that crashed.
