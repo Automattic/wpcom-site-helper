@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Agents Manager: Add an experiment, off by default, that shows the AI chat on non-editor wp-admin screens when the site has the WordPress Agent on.
 - Agents Manager: Respect the setting that turns off its site tools for AI agents in your browser. When the setting can't be read, the site tools stay off.
 - Custom Fonts: Add support for native font loading on Atomic.
+- Dashboard: Add a banner about gifting a WordPress.com site.
 - Fatal error email: Name the wp-admin screen that crashed.
 - Features: Add the stats-ai-tab feature, granted only by the stats-ai-tab-beta sticker and withheld by the stats-ai-tab-disabled sticker.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
