@@ -49,6 +49,7 @@ This is an alpha version! The changes listed here are not final.
 - Private Site: Give logged-out REST API requests the same response for all content.
 - Recent Comments widget: Stop listing comments on posts that are no longer public, and on media attached to them.
 - Share Post: Use a plain text title in drafts created from share links.
+- Sharing: Show the Settings › Sharing screen again on sites running Jetpack 16.5.1 or 16.5.2.
 - Site Editor: Make the back button open the default dashboard page when the address of the page to return to is not valid.
 - WooCommerce: Limit plugin installs and activations during store setup on trial plans to the payment and tax plugins that setup uses.
 
