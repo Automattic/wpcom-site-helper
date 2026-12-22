@@ -1,27 +1,74 @@
 {
 	"name": "automattic/wpcomsh",
 	"description": "A helper for connecting WordPress.com sites to external host infrastructure.",
-	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
+	"type": "wordpress-plugin",
 	"require": {
 		"php": ">=8.1",
 		"automattic/custom-fonts": "^3.0",
 		"automattic/custom-fonts-typekit": "^2.0",
+		"automattic/jetpack-autoloader": "^6.0.5-alpha",
+		"automattic/jetpack-composer-plugin": "^5.0.2-alpha",
+		"automattic/jetpack-config": "^4.0.2-alpha",
+		"automattic/jetpack-explat": "^0.6.12-alpha",
+		"automattic/jetpack-mu-wpcom": "^6.13.0-alpha",
+		"automattic/jetpack-post-list": "^0.10.18-alpha",
 		"automattic/text-media-widget-styles": "^2.0",
 		"automattic/wc-calypso-bridge": "^2.11.13",
-		"wordpress/classic-editor-plugin": "1.6.7",
-		"automattic/jetpack-autoloader": "^6.0.4",
-		"automattic/jetpack-composer-plugin": "^5.0.1",
-		"automattic/jetpack-config": "^4.0.1",
-		"automattic/jetpack-post-list": "^0.10.17",
-		"automattic/jetpack-mu-wpcom": "^6.13.0-alpha",
 		"tubalmartin/cssmin": "^4.1",
-		"automattic/jetpack-explat": "^0.6.11"
+		"wordpress/classic-editor-plugin": "1.6.7"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
+	"repositories": [
+		{
+			"name": "automattic/custom-fonts",
+			"type": "vcs",
+			"url": "https://github.com/Automattic/custom-fonts.git",
+			"no-api": true
+		},
+		{
+			"name": "automattic/custom-fonts-typekit",
+			"type": "vcs",
+			"url": "https://github.com/Automattic/custom-fonts-typekit.git",
+			"no-api": true
+		},
+		{
+			"name": "automattic/text-media-widget-styles",
+			"type": "vcs",
+			"url": "https://github.com/Automattic/text-media-widget-styles.git",
+			"no-api": true
+		},
+		{
+			"name": "automattic/wc-calypso-bridge",
+			"type": "vcs",
+			"url": "https://github.com/Automattic/wc-calypso-bridge.git",
+			"no-api": true
+		},
+		{
+			"type": "package",
+			"package": {
+				"name": "wordpress/classic-editor-plugin",
+				"version": "1.6.7",
+				"dist": {
+					"url": "https://downloads.wordpress.org/plugin/classic-editor.1.6.7.zip",
+					"type": "zip"
+				},
+				"source": {
+					"url": "https://plugins.svn.wordpress.org/classic-editor/",
+					"type": "svn",
+					"reference": "tags/1.6.7/"
+				},
+				"autoload": {
+					"classmap": []
+				}
+			}
+		}
+	],
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
 		"classmap": [
 			"customizer-fixes",
@@ -48,60 +95,6 @@
 			"wpcom-themes"
 		]
 	},
-	"scripts": {
-		"phpunit": [
-			"phpunit-select-config phpunit.#.xml.dist --colors=always"
-		],
-		"test-php": "@composer phpunit",
-		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
-	},
-	"repositories": [
-		{
-			"name": "automattic/custom-fonts",
-			"type": "vcs",
-			"no-api": true,
-			"url": "https://github.com/Automattic/custom-fonts.git"
-		},
-		{
-			"name": "automattic/custom-fonts-typekit",
-			"type": "vcs",
-			"no-api": true,
-			"url": "https://github.com/Automattic/custom-fonts-typekit.git"
-		},
-		{
-			"name": "automattic/text-media-widget-styles",
-			"type": "vcs",
-			"no-api": true,
-			"url": "https://github.com/Automattic/text-media-widget-styles.git"
-		},
-		{
-			"name": "automattic/wc-calypso-bridge",
-			"type": "vcs",
-			"no-api": true,
-			"url": "https://github.com/Automattic/wc-calypso-bridge.git"
-		},
-		{
-			"type": "package",
-			"package": {
-				"name": "wordpress/classic-editor-plugin",
-				"version": "1.6.7",
-				"dist": {
-					"url": "https://downloads.wordpress.org/plugin/classic-editor.1.6.7.zip",
-					"type": "zip"
-				},
-				"source": {
-					"url": "https://plugins.svn.wordpress.org/classic-editor/",
-					"type": "svn",
-					"reference": "tags/1.6.7/"
-				},
-				"autoload": {
-					"classmap": []
-				}
-			}
-		}
-	],
-	"minimum-stability": "dev",
-	"prefer-stable": true,
 	"config": {
 		"allow-plugins": {
 			"automattic/jetpack-autoloader": true,
@@ -110,7 +103,6 @@
 		"autoloader-suffix": "26841ac2064774301cbe06d174833bfc_wpcomshⓥ11_1_0_alpha"
 	},
 	"extra": {
-		"mirror-repo": "Automattic/wpcom-site-helper",
 		"autorelease": {
 			"rolling-release": true,
 			"titlefmt": "wpcomsh %s"
@@ -119,9 +111,17 @@
 		"changelogger": {
 			"versioning": "semver"
 		},
+		"mirror-repo": "Automattic/wpcom-site-helper",
 		"release-branch-prefix": "wpcomsh",
 		"version-constants": {
 			"WPCOMSH_VERSION": "wpcomsh.php"
 		}
+	},
+	"scripts": {
+		"phpunit": [
+			"phpunit-select-config phpunit.#.xml.dist --colors=always"
+		],
+		"test-php": "@composer phpunit",
+		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
 	}
 }
