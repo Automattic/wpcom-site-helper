@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 - Custom Fonts: Add support for native font loading on Atomic.
 - Dashboard: Add a banner about gifting a WordPress.com site.
 - Fatal error email: Name the wp-admin screen that crashed.
+- Features: Add the no-newsletter-email-promo feature for paid WordPress.com plans.
 - Features: Add the stats-ai-tab feature, granted only by the stats-ai-tab-beta sticker and withheld by the stats-ai-tab-disabled sticker.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 - WPCOM Features: Add the stats-advanced-modules feature, matching WordPress.com.
