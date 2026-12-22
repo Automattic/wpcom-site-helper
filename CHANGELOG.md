@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Say that real-time backups and restores come with the Business and Commerce plans.
 - My Jetpack: Show accurate feature details for WordPress.com plans.
 - Plugin Conflicts Guardian: raise the Atomic rollout to 5% of sites.
+- Protect: Show the Protect page on Atomic Personal and Premium plans once My Jetpack is turned on there, instead of only an upgrade prompt.
 - Switch to hourly rolling releases.
 - Themes: Show WordPress.com themes in a Marketplace tab on the Add Themes screen.
 - WPCOM Features: Grant Big Sky and Global Styles to Blogger plans.
