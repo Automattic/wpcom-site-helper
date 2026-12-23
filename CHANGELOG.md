@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - Help Center: Load it from WordPress.com in wp-admin and the editor, and open it in a separate window in browsers that block third-party cookies.
 - Incompatible Plugins: unblock SlimStat Analytics (wp-slimstat/wp-slimstat.php). Its default client-side tracking doesn't write to the database on page load, and 6.1.4 fixed the per-hit GeoIP option write.
 - My Jetpack: Say that real-time backups and restores come with the Business and Commerce plans.
+- My Jetpack: Send the Social upgrade to the WordPress.com plans that include Social's paid features.
 - My Jetpack: Show accurate feature details for WordPress.com plans.
 - Plugin Conflicts Guardian: raise the Atomic rollout to 5% of sites.
 - Plugins: Give every site the same Plugins menu, whatever its admin interface, and remove the Marketplace menu item.
