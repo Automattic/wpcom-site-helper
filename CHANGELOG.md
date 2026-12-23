@@ -29,6 +29,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show accurate feature details for WordPress.com plans.
 - Plugin Conflicts Guardian: raise the Atomic rollout to 5% of sites.
 - Plugins: Give every site the same Plugins menu, whatever its admin interface, and remove the Marketplace menu item.
+- Plugins: Make the premium plugin cards on Add Plugins shorter, with a smaller Marketplace label and one line that links to the extra plugins they come with.
 - Protect: Show the Protect page on Atomic Personal and Premium plans once My Jetpack is turned on there, instead of only an upgrade prompt.
 - Switch to hourly rolling releases.
 - Themes: Show WordPress.com themes in a Marketplace tab on the Add Themes screen.
