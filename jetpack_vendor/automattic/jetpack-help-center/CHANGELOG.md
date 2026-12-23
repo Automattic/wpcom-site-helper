@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Run the Help Center of every WoA site on WordPress.com, shown in a frame or in its own window.
 
 ### Removed
+- Remove the ended "Get Help" label experiment, which made a blocking request on every signed-in page load.
 - Remove the endpoint that streams replies from the support bots.
 
 ## [0.5.0] - 2026-12-11
