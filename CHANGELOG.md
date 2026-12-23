@@ -40,6 +40,7 @@ This is an alpha version! The changes listed here are not final.
 - Commerce: Turn on Jetpack AI, Backup, Podcast, Protect and SEO for new stores, by updating wc-calypso-bridge to 2.11.13.
 - Content Options: Respect post access settings when showing blog excerpts.
 - Custom CSS: Apply a private site's visibility settings to its linked stylesheet.
+- Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Fatal error email: Link to the site's WordPress.com dashboard instead of the request that caused the error.
 - Images: Fix a PHP warning and invalid image sizes on sites where a plugin changes resized image dimensions.
 - Images: Keep resized images at their chosen size after a site is transferred, instead of stretching them.
