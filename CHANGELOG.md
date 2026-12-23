@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Features: Add the no-newsletter-email-promo feature for paid WordPress.com plans.
 - Features: Add the stats-ai-tab feature, granted only by the stats-ai-tab-beta sticker and withheld by the stats-ai-tab-disabled sticker.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
+- Storage: Explain that a site and its staging site split the plan’s storage evenly.
 - WPCOM Features: Add the stats-advanced-modules feature, matching WordPress.com.
 - WPCOM Features: Add the stats-full-history feature.
 
