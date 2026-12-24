@@ -48,6 +48,7 @@ This is an alpha version! The changes listed here are not final.
 - Images: Keep resized images at their chosen size after a site is transferred, instead of stretching them.
 - Images: Load suitably sized images and show the Resolution setting for images uploaded before a site was transferred.
 - My Jetpack: Show Akismet as enabled by the host instead of offering a switch that turns itself back on.
+- My Jetpack: Stop listing stats and firewall features that WordPress.com plans do not include.
 - Plugins: Always remove temporary files after checking an uploaded plugin.
 - Plugins: Exclude plugins managed by WordPress.com from the Auto-updates Disabled view.
 - Prevent repeated Login Protection math questions on newly transferred or reset Atomic sites.
