@@ -51,6 +51,7 @@ This is an alpha version! The changes listed here are not final.
 - Launchpad: Link the "Write a welcome message" task to the Welcome email message section in Newsletter settings.
 - My Jetpack: Show Akismet as enabled by the host instead of offering a switch that turns itself back on.
 - My Jetpack: Stop listing stats and firewall features that WordPress.com plans do not include.
+- My Jetpack: Stop promising 1TB of video storage with a WordPress.com upgrade, and say which plans include VideoPress.
 - Plugins: Always remove temporary files after checking an uploaded plugin.
 - Plugins: Exclude plugins managed by WordPress.com from the Auto-updates Disabled view.
 - Prevent repeated Login Protection math questions on newly transferred or reset Atomic sites.
