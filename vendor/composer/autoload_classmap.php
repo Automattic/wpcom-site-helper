@@ -834,6 +834,7 @@ return array(
     'WPCOMSH_MailPoet_Subscribers_Stats_Report' => $baseDir . '/mailpoet/class-wpcomsh-mailpoet-subscribers-stats-report.php',
     'WPCOMSH_Recovery_Mode_Sync' => $baseDir . '/feature-plugins/class-wpcomsh-recovery-mode-sync.php',
     'WPCOMSH_Require_Connection_Owner' => $baseDir . '/jetpack-require-connection-owner/class-wpcomsh-require-connection-owner.php',
+    'WPCOM_Agent_Teaser' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-agent-teaser/class-wpcom-agent-teaser.php',
     'WPCOM_Category_Cloud_Widget' => $baseDir . '/widgets/class-wpcom-category-cloud-widget.php',
     'WPCOM_Enqueue_Dynamic_Script' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/common/wpcom-enqueue-dynamic-script/class-wpcom-enqueue-dynamic-script.php',
     'WPCOM_Features' => $baseDir . '/wpcom-features/class-wpcom-features.php',
