@@ -221,6 +221,7 @@ return array(
     'Automattic\\Jetpack\\Jetpack_Mu_Wpcom\\View_Token_Frame_Script' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-view-token/class-view-token-frame-script.php',
     'Automattic\\Jetpack\\Jetpack_Mu_Wpcom\\View_Token_Request' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-view-token/class-view-token-request.php',
     'Automattic\\Jetpack\\Jetpack_Mu_Wpcom\\WPCOM_Admin_Bar' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-admin-bar/class-wpcom-admin-bar.php',
+    'Automattic\\Jetpack\\Jetpack_Mu_Wpcom\\WPCOM_Agent_Teaser_AI_Editor_Page' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-agent-teaser/class-wpcom-agent-teaser-ai-editor-page.php',
     'Automattic\\Jetpack\\Jetpack_Mu_Wpcom\\WPCOM_Backup' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-backup/wpcom-backup.php',
     'Automattic\\Jetpack\\Jetpack_Mu_Wpcom\\WPCOM_Block_Editor\\Jetpack_WPCOM_Block_Editor' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-block-editor/class-jetpack-wpcom-block-editor.php',
     'Automattic\\Jetpack\\Jetpack_Mu_Wpcom\\WPCOM_Feature_Definitions' => $baseDir . '/jetpack_vendor/automattic/jetpack-mu-wpcom/src/features/wpcom-feature-definitions/class-wpcom-feature-definitions.php',
