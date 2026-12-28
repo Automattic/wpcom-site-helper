@@ -263,9 +263,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-mu-wpcom' => array(
-            'pretty_version' => '6.13.0-alpha.1798467533',
-            'version' => '6.13.0.0-alpha1798467533',
-            'reference' => '18b05e1e8878e6861c48db79353199476bc22a25',
+            'pretty_version' => '6.13.0-alpha.1798473395',
+            'version' => '6.13.0.0-alpha1798473395',
+            'reference' => '2d554102c095499272004b83bdb6c5a4c9cd2b1d',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-mu-wpcom',
             'aliases' => array(),
