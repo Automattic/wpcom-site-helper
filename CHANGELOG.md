@@ -38,6 +38,9 @@ This is an alpha version! The changes listed here are not final.
 - Themes: Show WordPress.com themes in a Marketplace tab on the Add Themes screen.
 - WPCOM Features: Grant Big Sky and Global Styles to Blogger plans.
 
+### Removed
+- Remove obsolete guards and fallbacks.
+
 ### Fixed
 - Block Editor: Check rgb() and rgba() colors in block styles more reliably, and keep comma-separated ones with decimal values.
 - Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
