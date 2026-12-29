@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Agents Manager: Add an experiment, off by default, that shows the AI chat on non-editor wp-admin screens when the site has the WordPress Agent on.
 - Agents Manager: Respect the setting that turns off its site tools for AI agents in your browser. When the setting can't be read, the site tools stay off.
+- Code block: Add a "Wrap text" setting.
 - Custom Fonts: Add support for native font loading on Atomic.
 - Dashboard: Add a banner about gifting a WordPress.com site.
 - Fatal error email: Name the wp-admin screen that crashed.
@@ -43,6 +44,8 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Block Editor: Check rgb() and rgba() colors in block styles more reliably, and keep comma-separated ones with decimal values.
+- Code block: Restore line wrapping for blocks created with the original Code block.
+- Code block: Show code left to right on right-to-left sites.
 - Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
 - Commerce: Turn on Jetpack AI, Backup, Podcast, Protect and SEO for new stores, by updating wc-calypso-bridge to 2.11.13.
 - Content Options: Respect post access settings when showing blog excerpts.
