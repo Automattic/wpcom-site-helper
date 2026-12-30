@@ -85,7 +85,7 @@
         'automattic/jetpack-blaze' => array(
             'pretty_version' => '0.31.3-alpha.1798547040',
             'version' => '0.31.3.0-alpha1798547040',
-            'reference' => '091d1d912b43d69bb9c8572192237106273100fd',
+            'reference' => '523c893ff949f6bec66762750801df291eeb83ed',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-blaze',
             'aliases' => array(),
@@ -263,9 +263,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-mu-wpcom' => array(
-            'pretty_version' => '6.13.0-alpha.1798604848',
-            'version' => '6.13.0.0-alpha1798604848',
-            'reference' => '5d87513ae190ce3a708259172d9e513b6a2ed1b2',
+            'pretty_version' => '6.13.0-alpha.1798640285',
+            'version' => '6.13.0.0-alpha1798640285',
+            'reference' => '4d92fa6b032de792dfa4861546740cc163d2e5de',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-mu-wpcom',
             'aliases' => array(),
@@ -362,9 +362,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-sync' => array(
-            'pretty_version' => '5.9.4',
-            'version' => '5.9.4.0',
-            'reference' => 'e9c16570fe55680ec80683bb5ab9427a81b73064',
+            'pretty_version' => '5.9.5-alpha.1798640285',
+            'version' => '5.9.5.0-alpha1798640285',
+            'reference' => '27b0aa1b0cfb5a3d85785e172ac4750e47e5fe8f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-sync',
             'aliases' => array(),
@@ -391,7 +391,7 @@
         'automattic/scheduled-updates' => array(
             'pretty_version' => '0.15.2-alpha.1797906895',
             'version' => '0.15.2.0-alpha1797906895',
-            'reference' => 'd46f0ef715c8a3ae52e884c19e23c5523c2df4d8',
+            'reference' => '468682c7e6b410417cd41665517eab94e895ae86',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/scheduled-updates',
             'aliases' => array(),
