@@ -44,6 +44,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Block Editor: Check rgb() and rgba() colors in block styles more reliably, and keep comma-separated ones with decimal values.
+- Block editor: Prevent the editor from crashing on browsers without Intl.Segmenter, such as Firefox before 125.
 - Code block: Restore line wrapping for blocks created with the original Code block.
 - Code block: Show code left to right on right-to-left sites.
 - Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
