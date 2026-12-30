@@ -67,6 +67,7 @@ This is an alpha version! The changes listed here are not final.
 - Private Site: Give logged-out REST API requests the same response for all content.
 - Recent Comments widget: Stop listing comments on posts that are no longer public, and on media attached to them.
 - Recovery mode: Report a fatal error to WordPress.com when the plugin that caused it loads before Jetpack.
+- Recovery mode: Report when a fatal error is fixed outside a recovery session, so an old error is no longer shown.
 - Share Post: Use a plain text title in drafts created from share links.
 - Sharing: Show the Settings › Sharing screen again on sites running Jetpack 16.5.1 or 16.5.2.
 - Site Editor: Make the back button open the default dashboard page when the address of the page to return to is not valid.
