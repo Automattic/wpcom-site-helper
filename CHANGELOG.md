@@ -44,6 +44,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
+- Agents Manager: Hide the "Knowledge and memory" link on sites that have no Guidelines page.
 - Block Editor: Check rgb() and rgba() colors in block styles more reliably, and keep comma-separated ones with decimal values.
 - Block editor: Prevent the editor from crashing on browsers without Intl.Segmenter, such as Firefox before 125.
 - Code block: Restore line wrapping for blocks created with the original Code block.
