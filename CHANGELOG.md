@@ -51,6 +51,7 @@ This is an alpha version! The changes listed here are not final.
 - Block editor: Prevent the editor from crashing on browsers without Intl.Segmenter, such as Firefox before 125.
 - Code block: Restore line wrapping for blocks created with the original Code block.
 - Code block: Show code left to right on right-to-left sites.
+- Comments: Put the caret in the comment editor on the first click in Safari.
 - Commerce: Keep Activity Log and Monetize on for new stores, by updating wc-calypso-bridge to 2.11.12.
 - Commerce: Turn on Jetpack AI, Backup, Podcast, Protect and SEO for new stores, by updating wc-calypso-bridge to 2.11.13.
 - Content Options: Respect post access settings when showing blog excerpts.
