@@ -28,6 +28,7 @@ This is an alpha version! The changes listed here are not final.
 - Incompatible Plugins: unblock SlimStat Analytics (wp-slimstat/wp-slimstat.php). Its default client-side tracking doesn't write to the database on page load, and 6.1.4 fixed the per-hit GeoIP option write.
 - Jetpack Social: Let every WordPress.com plan share a published post again.
 - Launchpad: Remove the "Select a design" task that could no longer be completed.
+- My Jetpack: Promise the daily scan in the Protect description only on plans that include it.
 - My Jetpack: Say that real-time backups and restores come with the Business and Commerce plans.
 - My Jetpack: Send the Search upgrade to WordPress.com's checkout instead of Jetpack's pricing page.
 - My Jetpack: Send the Social upgrade to the WordPress.com plans that include Social's paid features.
