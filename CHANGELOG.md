@@ -43,6 +43,7 @@ This is an alpha version! The changes listed here are not final.
 - WPCOM Features: Grant Big Sky and Global Styles to Blogger plans.
 
 ### Removed
+- Launchpad: Remove the checklists of the retired design-first, assembler-first and link-in-bio onboarding flows.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
